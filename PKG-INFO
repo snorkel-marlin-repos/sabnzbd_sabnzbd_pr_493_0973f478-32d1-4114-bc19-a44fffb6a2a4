@@ -1,0 +1,10 @@
+Metadata-Version: 1.0
+Name: SABnzbd
+Version: 0.8.0Beta4
+Summary: SABnzbd-0.8.0Beta4
+Home-page: http://sabnzbd.org
+Author: The SABnzbd Team
+Author-email: team@sabnzbd.org
+License: GNU General Public License 2 (GPL2 or later)
+Description: Fully automated Usenet Binary Downloader
+Platform: posix

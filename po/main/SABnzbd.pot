@@ -1,0 +1,4495 @@
+#
+# SABnzbd Translation Template file MAIN
+# Copyright 2011-2015 The SABnzbd-Team
+#   team@sabnzbd.org
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: SABnzbd-1.1.x\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: shypike@sabnzbd.org\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=ASCII\n"
+"Content-Transfer-Encoding: 7bit\n"
+"POT-Creation-Date: 2016-02-19 22:46+CET\n"
+"Generated-By: pygettext.py 1.5\n"
+
+
+#: SABnzbd.py:326 [Error message]
+msgid "Failed to start web-interface"
+msgstr ""
+
+#: SABnzbd.py:362 [Warning message]
+msgid "Cannot find web template: %s, trying standard template"
+msgstr ""
+
+#: SABnzbd.py:486 [Error message]
+msgid "_yenc module... NOT found!"
+msgstr ""
+
+#: SABnzbd.py:493 [Error message]
+msgid "par2 binary... NOT found!"
+msgstr ""
+
+#: SABnzbd.py:502 [Warning message]
+msgid "unrar binary... NOT found"
+msgstr ""
+
+#: SABnzbd.py:508 [Warning message]
+msgid "unzip binary... NOT found!"
+msgstr ""
+
+#: SABnzbd.py:514
+msgid "7za binary... NOT found!"
+msgstr ""
+
+#: SABnzbd.py:665 [Warning message]
+msgid "Please be aware the 0.0.0.0 hostname will need an IPv6 address for external access"
+msgstr ""
+
+#: SABnzbd.py:695 [Error message]
+msgid "HTTP and HTTPS ports cannot be the same"
+msgstr ""
+
+#: SABnzbd.py:1320 [Error message]
+msgid "Initializing %s-%s failed, aborting"
+msgstr ""
+
+#: SABnzbd.py:1403 [Warning message]
+msgid "Disabled HTTPS because of missing CERT and KEY files"
+msgstr ""
+
+#: SABnzbd.py:1533 [Error message] # SABnzbd.py:1536 [Error message] # SABnzbd.py:1539 [Error message]
+msgid "Failed to start web-interface: "
+msgstr ""
+
+#: SABnzbd.py:1561
+msgid "SABnzbd %s started"
+msgstr ""
+
+#: SABnzbd.py:1580 [Error message]
+msgid "Cannot reach the SABHelper service"
+msgstr ""
+
+#: SABnzbd.py:1609 # sabnzbd/growler.py:69 [Message class for Growl server] # sabnzbd/skintext.py:275 [Status page, table column header, actual message]
+msgid "Warning"
+msgstr ""
+
+#: SABnzbd.py:1613 # sabnzbd/growler.py:70 [Message class for Growl server]
+msgid "Error"
+msgstr ""
+
+#: SABnzbd.py:1730 # sabnzbd/osxmenu.py:783
+msgid "SABnzbd shutdown finished"
+msgstr ""
+
+#: sabnzbd/__init__.py:177 [Warning message]
+msgid "Signal %s caught, saving and exiting..."
+msgstr ""
+
+#: sabnzbd/__init__.py:435 [Error message]
+msgid "Fatal error at saving state"
+msgstr ""
+
+#: sabnzbd/__init__.py:521
+msgid "Trying to fetch NZB from %s"
+msgstr ""
+
+#: sabnzbd/__init__.py:596 [Error message] # sabnzbd/__init__.py:887 [Error message] # sabnzbd/__init__.py:957 [Error message]
+msgid "Saving %s failed"
+msgstr ""
+
+#: sabnzbd/__init__.py:664 [Error message]
+msgid "Cannot create temp file for %s"
+msgstr ""
+
+#: sabnzbd/__init__.py:683 [Warning message] # sabnzbd/__init__.py:694 [Warning message]
+msgid "Trying to set status of non-existing server %s"
+msgstr ""
+
+#: sabnzbd/__init__.py:831 [Warning message]
+msgid "Too little diskspace forcing PAUSE"
+msgstr ""
+
+#: sabnzbd/__init__.py:857 [Error message]
+msgid "Failure in tempfile.mkstemp"
+msgstr ""
+
+#: sabnzbd/__init__.py:917 [Error message]
+msgid "Loading %s failed"
+msgstr ""
+
+#: sabnzbd/__init__.py:983 [Error message]
+msgid "Loading %s failed with error %s"
+msgstr ""
+
+#: sabnzbd/api.py:725 # sabnzbd/api.py:731 # sabnzbd/api.py:738 # sabnzbd/api.py:745
+#: sabnzbd/api.py:752 # sabnzbd/api.py:759 # sabnzbd/api.py:766
+#: sabnzbd/skintext.py:629
+msgid "Test Notification"
+msgstr ""
+
+#: sabnzbd/api.py:1626 # sabnzbd/skintext.py:90 [No value, used in dropdown menus] # sabnzbd/skintext.py:734 [Job details page, select no files]
+msgid "None"
+msgstr ""
+
+#: sabnzbd/api.py:1628 # sabnzbd/interface.py:109 # sabnzbd/skintext.py:89 [Default value, used in dropdown menus]
+msgid "Default"
+msgstr ""
+
+#: sabnzbd/api.py:1695 # sabnzbd/interface.py:2665 # sabnzbd/interface.py:2810
+#: sabnzbd/skintext.py:776
+msgid "ERROR:"
+msgstr ""
+
+#: sabnzbd/api.py:1760
+msgid "unknown"
+msgstr ""
+
+#: sabnzbd/api.py:1788 [Error message]
+msgid "Failed to compile regex for search term: %s"
+msgstr ""
+
+#: sabnzbd/api.py:1999
+msgid "d"
+msgstr ""
+
+#: sabnzbd/api.py:2000
+msgid "h"
+msgstr ""
+
+#: sabnzbd/api.py:2001
+msgid "m"
+msgstr ""
+
+#: sabnzbd/assembler.py:98 [Error message]
+msgid "Disk full! Forcing Pause"
+msgstr ""
+
+#: sabnzbd/assembler.py:100 [Error message]
+msgid "Disk error on creating file %s"
+msgstr ""
+
+#: sabnzbd/assembler.py:104 [Error message]
+msgid "Fatal error in Assembler"
+msgstr ""
+
+#: sabnzbd/assembler.py:117 [Warning message]
+msgid "WARNING: Paused job \"%s\" because of encrypted RAR file"
+msgstr ""
+
+#: sabnzbd/assembler.py:120 [Warning message]
+msgid "WARNING: Aborted job \"%s\" because of encrypted RAR file"
+msgstr ""
+
+#: sabnzbd/assembler.py:121
+msgid "Aborted, encryption detected"
+msgstr ""
+
+#: sabnzbd/assembler.py:127 [Warning message]
+msgid "WARNING: In \"%s\" unwanted extension in RAR file. Unwanted file is %s "
+msgstr ""
+
+#: sabnzbd/assembler.py:128
+msgid "Unwanted extension is in rar file %s"
+msgstr ""
+
+#: sabnzbd/assembler.py:135
+msgid "Aborted, unwanted extension detected"
+msgstr ""
+
+#: sabnzbd/assembler.py:141 [Warning message]
+msgid "WARNING: Paused job \"%s\" because of rating (%s)"
+msgstr ""
+
+#: sabnzbd/assembler.py:144 [Warning message]
+msgid "WARNING: Aborted job \"%s\" because of rating (%s)"
+msgstr ""
+
+#: sabnzbd/assembler.py:145
+msgid "Aborted, rating filter matched (%s)"
+msgstr ""
+
+#: sabnzbd/assembler.py:180
+msgid "%s missing"
+msgstr ""
+
+#: sabnzbd/assembler.py:403
+msgid "video"
+msgstr ""
+
+#: sabnzbd/assembler.py:405
+msgid "audio"
+msgstr ""
+
+#: sabnzbd/assembler.py:407
+msgid "spam"
+msgstr ""
+
+#: sabnzbd/assembler.py:409
+msgid "passworded"
+msgstr ""
+
+#: sabnzbd/assembler.py:411
+msgid "downvoted"
+msgstr ""
+
+#: sabnzbd/assembler.py:413
+msgid "keywords"
+msgstr ""
+
+#: sabnzbd/bpsmeter.py:252 [Warning message]
+msgid "Quota spent, pausing downloading"
+msgstr ""
+
+#: sabnzbd/cfg.py:46
+msgid "%s is not a valid email address"
+msgstr ""
+
+#: sabnzbd/cfg.py:54 # sabnzbd/interface.py:1883
+msgid "Server address required"
+msgstr ""
+
+#: sabnzbd/config.py:236
+msgid "Cannot create %s folder %s"
+msgstr ""
+
+#: sabnzbd/config.py:833 [Error message] # sabnzbd/config.py:853 [Error message]
+msgid "Cannot write to INI file %s"
+msgstr ""
+
+#: sabnzbd/config.py:842 [Error message]
+msgid "Cannot create backup file for %s"
+msgstr ""
+
+#: sabnzbd/config.py:985 [Error message]
+msgid "Incorrectly encoded password %s"
+msgstr ""
+
+#: sabnzbd/config.py:1009
+msgid "%s is not a correct octal value"
+msgstr ""
+
+#: sabnzbd/config.py:1018
+msgid "UNC path \"%s\" not allowed here"
+msgstr ""
+
+#: sabnzbd/config.py:1026
+msgid "Error: Path length should be below %s."
+msgstr ""
+
+#: sabnzbd/config.py:1030
+msgid "Error: Queue not empty, cannot change folder."
+msgstr ""
+
+#: sabnzbd/config.py:1039
+msgid "Folder \"%s\" does not exist"
+msgstr ""
+
+#: sabnzbd/database.py:124 [Error message]
+msgid "Cannot write to History database, check access rights!"
+msgstr ""
+
+#: sabnzbd/database.py:128 [Error message]
+msgid "Damaged History database, created empty replacement"
+msgstr ""
+
+#: sabnzbd/database.py:137 [Error message]
+msgid "SQL Command Failed, see log"
+msgstr ""
+
+#: sabnzbd/database.py:183 [Error message]
+msgid "SQL Commit Failed, see log"
+msgstr ""
+
+#: sabnzbd/database.py:191 [Error message]
+msgid "Failed to close database, see log"
+msgstr ""
+
+#: sabnzbd/database.py:468 [Error message] # sabnzbd/database.py:485 [Error message]
+msgid "Invalid stage logging in history for %s"
+msgstr ""
+
+#: sabnzbd/decoder.py:109
+msgid "Decoding %s failed"
+msgstr ""
+
+#: sabnzbd/decoder.py:122
+msgid "CRC Error in %s (%s -> %s)"
+msgstr ""
+
+#: sabnzbd/decoder.py:153
+msgid "Badly formed yEnc article in %s"
+msgstr ""
+
+#: sabnzbd/decoder.py:163
+msgid "Unknown Error while decoding %s"
+msgstr ""
+
+#: sabnzbd/decoder.py:225
+msgid "%s => missing from all servers, discarding"
+msgstr ""
+
+#: sabnzbd/dirscanner.py:140 [Error message] # sabnzbd/dirscanner.py:225 [Error message]
+msgid "Error removing %s"
+msgstr ""
+
+#: sabnzbd/dirscanner.py:183 [Warning message]
+msgid "Cannot read %s"
+msgstr ""
+
+#: sabnzbd/dirscanner.py:323 [Error message] # sabnzbd/dirscanner.py:406 [Error message]
+msgid "Cannot read Watched Folder %s"
+msgstr ""
+
+#: sabnzbd/downloader.py:243
+msgid "Resuming"
+msgstr ""
+
+#: sabnzbd/downloader.py:252 # sabnzbd/osxmenu.py:465 # sabnzbd/sabtray.py:88
+#: sabnzbd/sabtraylinux.py:88 # sabnzbd/skintext.py:38 [PP status] # sabnzbd/skintext.py:199 [Priority pick list]
+#: sabnzbd/skintext.py:912
+msgid "Paused"
+msgstr ""
+
+#: sabnzbd/downloader.py:297 [Warning message] # sabnzbd/interface.py:1722 [Warning message] # sabnzbd/skintext.py:750
+msgid "You must set a maximum bandwidth before you can set a bandwidth limit"
+msgstr ""
+
+#: sabnzbd/downloader.py:354 # sabnzbd/downloader.py:355 [Warning message]
+msgid "Server %s will be ignored for %s minutes"
+msgstr ""
+
+#: sabnzbd/downloader.py:447 [Error message]
+msgid "Failed to initialize %s@%s with reason: %s"
+msgstr ""
+
+#: sabnzbd/downloader.py:578 # sabnzbd/downloader.py:579 [Error message]
+msgid "Too many connections to server %s"
+msgstr ""
+
+#: sabnzbd/downloader.py:586 # sabnzbd/downloader.py:588 [Error message]
+msgid "Probable account sharing"
+msgstr ""
+
+#: sabnzbd/downloader.py:593 # sabnzbd/downloader.py:594 [Error message]
+msgid "Failed login for server %s"
+msgstr ""
+
+#: sabnzbd/downloader.py:600 # sabnzbd/downloader.py:601 [Warning message]
+#: sabnzbd/downloader.py:616 # sabnzbd/downloader.py:617 [Error message]
+msgid "Cannot connect to server %s [%s]"
+msgstr ""
+
+#: sabnzbd/downloader.py:631 [Error message]
+msgid "Connecting %s@%s failed, message=%s"
+msgstr ""
+
+#: sabnzbd/downloader.py:666 # sabnzbd/downloader.py:669
+msgid "Server %s requires user/password"
+msgstr ""
+
+#: sabnzbd/downloader.py:774 [Error message]
+msgid "Suspect error in downloader"
+msgstr ""
+
+#: sabnzbd/downloader.py:855 # sabnzbd/skintext.py:832
+msgid "Shutting down"
+msgstr ""
+
+#: sabnzbd/emailer.py:96 # sabnzbd/emailer.py:98
+msgid "Failed to connect to mail server"
+msgstr ""
+
+#: sabnzbd/emailer.py:110
+msgid "Failed to initiate TLS connection"
+msgstr ""
+
+#: sabnzbd/emailer.py:117
+msgid "The server didn't reply properly to the helo greeting"
+msgstr ""
+
+#: sabnzbd/emailer.py:119
+msgid "Failed to authenticate to mail server"
+msgstr ""
+
+#: sabnzbd/emailer.py:121
+msgid "No suitable authentication method was found"
+msgstr ""
+
+#: sabnzbd/emailer.py:123
+msgid "Unknown authentication failure in mail server"
+msgstr ""
+
+#: sabnzbd/emailer.py:137
+msgid "Failed to send e-mail"
+msgstr ""
+
+#: sabnzbd/emailer.py:142
+msgid "Failed to close mail connection"
+msgstr ""
+
+#: sabnzbd/emailer.py:148
+msgid "Email succeeded"
+msgstr ""
+
+#: sabnzbd/emailer.py:174 [Error message]
+msgid "Cannot find email templates in %s"
+msgstr ""
+
+#: sabnzbd/emailer.py:205
+msgid "No recipients given, no email sent"
+msgstr ""
+
+#: sabnzbd/emailer.py:207
+msgid "Invalid encoding of email template %s"
+msgstr ""
+
+#: sabnzbd/emailer.py:210
+msgid "No email templates found"
+msgstr ""
+
+#: sabnzbd/emailer.py:271
+msgid ""
+"To: %s\n"
+"From: %s\n"
+"Date: %s\n"
+"Subject: SABnzbd reports Disk Full\n"
+"\n"
+"Hi,\n"
+"\n"
+"SABnzbd has stopped downloading, because the disk is almost full.\n"
+"Please make room and resume SABnzbd manually.\n"
+"\n"
+msgstr ""
+
+#: sabnzbd/growler.py:64 [Message class for Growl server]
+msgid "Startup/Shutdown"
+msgstr ""
+
+#: sabnzbd/growler.py:65 [Message class for Growl server]
+msgid "Added NZB"
+msgstr ""
+
+#: sabnzbd/growler.py:66
+msgid "Post-processing started"
+msgstr ""
+
+#: sabnzbd/growler.py:67 [Message class for Growl server]
+msgid "Job finished"
+msgstr ""
+
+#: sabnzbd/growler.py:68 [Message class for Growl server]
+msgid "Job failed"
+msgstr ""
+
+#: sabnzbd/growler.py:71 [Message class for Growl server]
+msgid "Disk full"
+msgstr ""
+
+#: sabnzbd/growler.py:72 [Message class for Growl server]
+msgid "Queue finished"
+msgstr ""
+
+#: sabnzbd/growler.py:73 [Message class for Growl server]
+msgid "Other Messages"
+msgstr ""
+
+#: sabnzbd/growler.py:302 # sabnzbd/growler.py:333
+msgid "Not available"
+msgstr ""
+
+#: sabnzbd/growler.py:376 # sabnzbd/growler.py:431 # sabnzbd/growler.py:491
+msgid "Cannot send, missing required data"
+msgstr ""
+
+#: sabnzbd/growler.py:413 [Warning message] # sabnzbd/growler.py:415
+msgid "Failed to send Prowl message"
+msgstr ""
+
+#: sabnzbd/growler.py:472 [Error message]
+msgid "Bad response from Pushover (%s): %s"
+msgstr ""
+
+#: sabnzbd/growler.py:475 [Warning message] # sabnzbd/growler.py:477
+msgid "Failed to send pushover message"
+msgstr ""
+
+#: sabnzbd/growler.py:532 [Error message]
+msgid "Bad response from Pushbullet (%s): %s"
+msgstr ""
+
+#: sabnzbd/growler.py:537 [Warning message] # sabnzbd/growler.py:539
+msgid "Failed to send pushbullet message"
+msgstr ""
+
+#: sabnzbd/growler.py:547 # sabnzbd/growler.py:549
+msgid "Failed to send Windows notification"
+msgstr ""
+
+#: sabnzbd/interface.py:85
+msgid "Warning: LOCALHOST is ambiguous, use numerical IP-address."
+msgstr ""
+
+#: sabnzbd/interface.py:90
+msgid "Server address \"%s:%s\" is not valid."
+msgstr ""
+
+#: sabnzbd/interface.py:230 [Warning message]
+msgid "Missing Session key"
+msgstr ""
+
+#: sabnzbd/interface.py:231
+msgid "Error: Session Key Required"
+msgstr ""
+
+#: sabnzbd/interface.py:233 [Warning message] # sabnzbd/interface.py:234
+msgid "Error: Session Key Incorrect"
+msgstr ""
+
+#: sabnzbd/interface.py:270
+msgid "API Key missing, please enter the api key from Config->General into your 3rd party program:"
+msgstr ""
+
+#: sabnzbd/interface.py:277
+msgid "API Key incorrect, Use the api key from Config->General in your 3rd party program:"
+msgstr ""
+
+#: sabnzbd/interface.py:286
+msgid "Authentication missing, please enter username/password from Config->General into your 3rd party program:"
+msgstr ""
+
+#: sabnzbd/interface.py:298
+msgid "Error: No secondary interface defined."
+msgstr ""
+
+#: sabnzbd/interface.py:338 [Warning message]
+msgid "Try our new skin Glitter! Fresh new design that is optimized for desktop and mobile devices. Go to Config -> General to change your skin."
+msgstr ""
+
+#: sabnzbd/interface.py:366
+msgid "Your UNRAR version is %s, we recommend version %s or higher.<br />"
+msgstr ""
+
+#: sabnzbd/interface.py:369
+msgid "No UNRAR program found, unpacking RAR files is not possible<br />"
+msgstr ""
+
+#: sabnzbd/interface.py:371
+msgid "No PAR2 program found, repairs not possible<br />"
+msgstr ""
+
+#: sabnzbd/interface.py:590 # sabnzbd/newswrapper.py:314
+#: sabnzbd/utils/servertests.py:129
+msgid "Authentication failed, check username/password."
+msgstr ""
+
+#: sabnzbd/interface.py:1074 # sabnzbd/skintext.py:93 [Bytes (used as postfix, as in "GB", "TB")]
+msgid "B"
+msgstr ""
+
+#: sabnzbd/interface.py:1296 # sabnzbd/interface.py:1308
+msgid "Initiating restart...<br />"
+msgstr ""
+
+#: sabnzbd/interface.py:1298 # sabnzbd/interface.py:1310
+msgid "&nbsp<br />SABnzbd shutdown finished.<br />Wait for about 5 second and then click the button below.<br /><br /><strong><a href=\"..\">Refresh</a></strong><br />"
+msgstr ""
+
+#: sabnzbd/interface.py:2011 # sabnzbd/skintext.py:578 [Config->RSS, tab header]
+msgid "Feed"
+msgstr ""
+
+#: sabnzbd/interface.py:2269
+msgid "Daily"
+msgstr ""
+
+#: sabnzbd/interface.py:2270 # sabnzbd/skintext.py:105
+msgid "Monday"
+msgstr ""
+
+#: sabnzbd/interface.py:2271 # sabnzbd/skintext.py:106
+msgid "Tuesday"
+msgstr ""
+
+#: sabnzbd/interface.py:2272 # sabnzbd/skintext.py:107
+msgid "Wednesday"
+msgstr ""
+
+#: sabnzbd/interface.py:2273 # sabnzbd/skintext.py:108
+msgid "Thursday"
+msgstr ""
+
+#: sabnzbd/interface.py:2274 # sabnzbd/skintext.py:109
+msgid "Friday"
+msgstr ""
+
+#: sabnzbd/interface.py:2275 # sabnzbd/skintext.py:110
+msgid "Saturday"
+msgstr ""
+
+#: sabnzbd/interface.py:2276 # sabnzbd/skintext.py:111
+msgid "Sunday"
+msgstr ""
+
+#: sabnzbd/interface.py:2307 # sabnzbd/skintext.py:118
+msgid "off"
+msgstr ""
+
+#: sabnzbd/interface.py:2319
+msgid "Undefined server!"
+msgstr ""
+
+#: sabnzbd/interface.py:2656
+msgid "&nbsp;Resolving address"
+msgstr ""
+
+#: sabnzbd/interface.py:2665 # sabnzbd/skintext.py:768
+msgid "WARNING:"
+msgstr ""
+
+#: sabnzbd/interface.py:2810
+msgid "Incorrect parameter"
+msgstr ""
+
+#: sabnzbd/interface.py:2810 # sabnzbd/interface.py:2832
+msgid "Back"
+msgstr ""
+
+#: sabnzbd/interface.py:2965 # sabnzbd/interface.py:2969
+#: sabnzbd/interface.py:2973 # sabnzbd/interface.py:2977
+#: sabnzbd/interface.py:2981 # sabnzbd/interface.py:2985
+#: sabnzbd/interface.py:2989 # sabnzbd/interface.py:2993
+msgid "Incorrect value for %s: %s"
+msgstr ""
+
+#: sabnzbd/misc.py:436 [Error message] # sabnzbd/tvsort.py:170 [Error message]
+msgid "Cannot create directory %s"
+msgstr ""
+
+#: sabnzbd/misc.py:443 [Error message]
+msgid "%s directory: %s error accessing"
+msgstr ""
+
+#: sabnzbd/misc.py:808 [Error message]
+msgid "Failed making (%s)"
+msgstr ""
+
+#: sabnzbd/misc.py:844 [Error message] # sabnzbd/postproc.py:376
+msgid "Failed moving %s to %s"
+msgstr ""
+
+#: sabnzbd/misc.py:1137 [Warning message]
+msgid "pyopenssl module missing, please install for https access"
+msgstr ""
+
+#: sabnzbd/misc.py:1155 [Error message]
+msgid "Error creating SSL key and certificate"
+msgstr ""
+
+#: sabnzbd/misc.py:1345 [Error message]
+msgid "Cannot change permissions of %s"
+msgstr ""
+
+#: sabnzbd/newsunpack.py:200 [Warning message]
+msgid "Unpack nesting too deep [%s]"
+msgstr ""
+
+#: sabnzbd/newsunpack.py:381
+msgid "Joining"
+msgstr ""
+
+#: sabnzbd/newsunpack.py:399
+msgid "Incomplete sequence of joinable files"
+msgstr ""
+
+#: sabnzbd/newsunpack.py:400 # sabnzbd/newsunpack.py:408
+msgid "File join of %s failed"
+msgstr ""
+
+#: sabnzbd/newsunpack.py:401 # sabnzbd/newsunpack.py:409
+msgid "[%s] Error \"%s\" while joining files"
+msgstr ""
+
+#: sabnzbd/newsunpack.py:402 [Error message] # sabnzbd/newsunpack.py:410 [Error message]
+msgid "Error \"%s\" while running file_join on %s"
+msgstr ""
+
+#: sabnzbd/newsunpack.py:404
+msgid "[%s] Joined %s files"
+msgstr ""
+
+#: sabnzbd/newsunpack.py:460 # sabnzbd/newsunpack.py:828
+msgid "Unpacking failed, %s"
+msgstr ""
+
+#: sabnzbd/newsunpack.py:462
+msgid "[%s] Error \"%s\" while unpacking RAR files"
+msgstr ""
+
+#: sabnzbd/newsunpack.py:464 [Error message]
+msgid "Error \"%s\" while running rar_unpack on %s"
+msgstr ""
+
+#: sabnzbd/newsunpack.py:480 [Warning message] # sabnzbd/newsunpack.py:490 [Warning message]
+#: sabnzbd/newsunpack.py:813 [Warning message] # sabnzbd/newsunpack.py:823 [Warning message]
+#: sabnzbd/newsunpack.py:998 [Warning message] # sabnzbd/newsunpack.py:1003 [Warning message]
+#: sabnzbd/newsunpack.py:1097 [Warning message] # sabnzbd/newsunpack.py:1107 [Warning message]
+#: sabnzbd/newsunpack.py:1114 [Warning message] # sabnzbd/newsunpack.py:1121 [Warning message]
+#: sabnzbd/newsunpack.py:1137 [Warning message]
+msgid "Deleting %s failed!"
+msgstr ""
+
+#: sabnzbd/newsunpack.py:538
+msgid "Trying unrar with password \"%s\""
+msgstr ""
+
+#: sabnzbd/newsunpack.py:546 [Error message] # sabnzbd/newsunpack.py:701
+#: sabnzbd/newsunpack.py:702 # sabnzbd/newsunpack.py:947 [Error message]
+msgid "Unpacking failed, archive requires a password"
+msgstr ""
+
+#: sabnzbd/newsunpack.py:611 # sabnzbd/newsunpack.py:634
+#: sabnzbd/newsunpack.py:788 # sabnzbd/newsunpack.py:884
+msgid "Unpacking"
+msgstr ""
+
+#: sabnzbd/newsunpack.py:646 # sabnzbd/newsunpack.py:647
+msgid "Unpacking failed, unable to find %s"
+msgstr ""
+
+#: sabnzbd/newsunpack.py:649 [Warning message]
+msgid "ERROR: unable to find \"%s\""
+msgstr ""
+
+#: sabnzbd/newsunpack.py:654
+msgid "Unpacking failed, CRC error"
+msgstr ""
+
+#: sabnzbd/newsunpack.py:655 # sabnzbd/newsunpack.py:657 [Warning message]
+msgid "ERROR: CRC failed in \"%s\""
+msgstr ""
+
+#: sabnzbd/newsunpack.py:661 # sabnzbd/newsunpack.py:662
+#: sabnzbd/newsunpack.py:674 # sabnzbd/newsunpack.py:675
+msgid "Unpacking failed, write error or disk is full?"
+msgstr ""
+
+#: sabnzbd/newsunpack.py:664 [Error message] # sabnzbd/newsunpack.py:676 [Error message]
+msgid "ERROR: write error (%s)"
+msgstr ""
+
+#: sabnzbd/newsunpack.py:670 # sabnzbd/newsunpack.py:671
+msgid "Unpacking failed, path is too long"
+msgstr ""
+
+#: sabnzbd/newsunpack.py:672 [Error message]
+msgid "ERROR: path too long (%s)"
+msgstr ""
+
+#: sabnzbd/newsunpack.py:681
+msgid "Unpacking failed, see log"
+msgstr ""
+
+#: sabnzbd/newsunpack.py:682 [Warning message] # sabnzbd/newsunpack.py:683
+msgid "ERROR: %s"
+msgstr ""
+
+#: sabnzbd/newsunpack.py:713 # sabnzbd/newsunpack.py:714
+msgid "Unusable RAR file"
+msgstr ""
+
+#: sabnzbd/newsunpack.py:753
+msgid "Missing expected file: %s => unrar error?"
+msgstr ""
+
+#: sabnzbd/newsunpack.py:756
+msgid "Unpacking failed, an expected file was not unpacked"
+msgstr ""
+
+#: sabnzbd/newsunpack.py:758
+msgid "Unpacking failed, these file(s) are missing:"
+msgstr ""
+
+#: sabnzbd/newsunpack.py:766
+msgid "Unpacked %s files/folders in %s"
+msgstr ""
+
+#: sabnzbd/newsunpack.py:800 # sabnzbd/newsunpack.py:899
+msgid "%s files in %s"
+msgstr ""
+
+#: sabnzbd/newsunpack.py:829 [Error message]
+msgid "Error \"%s\" while running unzip() on %s"
+msgstr ""
+
+#: sabnzbd/newsunpack.py:938
+msgid "Trying 7zip with password \"%s\""
+msgstr ""
+
+#: sabnzbd/newsunpack.py:975
+msgid "7ZIP set \"%s\" is incomplete, cannot unpack"
+msgstr ""
+
+#: sabnzbd/newsunpack.py:1006
+msgid "Could not unpack %s"
+msgstr ""
+
+#: sabnzbd/newsunpack.py:1028
+msgid "Quick Checking"
+msgstr ""
+
+#: sabnzbd/newsunpack.py:1028 # sabnzbd/newsunpack.py:1053
+#: sabnzbd/skintext.py:27 [PP phase "repair"] # sabnzbd/skintext.py:301
+msgid "Repair"
+msgstr ""
+
+#: sabnzbd/newsunpack.py:1032
+msgid "[%s] Quick Check OK"
+msgstr ""
+
+#: sabnzbd/newsunpack.py:1053
+msgid "Starting Repair"
+msgstr ""
+
+#: sabnzbd/newsunpack.py:1070 [Warning message]
+msgid "Par verify failed on %s, while QuickCheck succeeded!"
+msgstr ""
+
+#: sabnzbd/newsunpack.py:1080 # sabnzbd/newsunpack.py:1140
+msgid "Repairing failed, %s"
+msgstr ""
+
+#: sabnzbd/newsunpack.py:1081 [Error message]
+msgid "Error %s while running par2_repair on set %s"
+msgstr ""
+
+#: sabnzbd/newsunpack.py:1141 [Error message]
+msgid "Error \"%s\" while running par2_repair on set %s"
+msgstr ""
+
+#: sabnzbd/newsunpack.py:1263
+msgid "[%s] PAR2 received incorrect options, check your Config->Switches settings"
+msgstr ""
+
+#: sabnzbd/newsunpack.py:1268
+msgid "[%s] Verified in %s, all files correct"
+msgstr ""
+
+#: sabnzbd/newsunpack.py:1275
+msgid "[%s] Verified in %s, repair is required"
+msgstr ""
+
+#: sabnzbd/newsunpack.py:1290
+msgid "Main packet not found..."
+msgstr ""
+
+#: sabnzbd/newsunpack.py:1317
+msgid "Invalid par2 files, cannot verify or repair"
+msgstr ""
+
+#: sabnzbd/newsunpack.py:1356 # sabnzbd/newsunpack.py:1391
+msgid "Repair failed, not enough repair blocks (%s short)"
+msgstr ""
+
+#: sabnzbd/newsunpack.py:1386
+msgid "Fetching %s blocks..."
+msgstr ""
+
+#: sabnzbd/newsunpack.py:1388
+msgid "Fetching"
+msgstr ""
+
+#: sabnzbd/newsunpack.py:1399 # sabnzbd/newsunpack.py:1404
+msgid "Repairing"
+msgstr ""
+
+#: sabnzbd/newsunpack.py:1408
+msgid "[%s] Repaired in %s"
+msgstr ""
+
+#: sabnzbd/newsunpack.py:1467 # sabnzbd/newsunpack.py:1485
+msgid "Verifying"
+msgstr ""
+
+#: sabnzbd/newswrapper.py:213 [Error message]
+msgid "Error importing OpenSSL module. Connecting with NON-SSL"
+msgstr ""
+
+#: sabnzbd/newswrapper.py:258
+msgid "This server does not allow SSL on this port"
+msgstr ""
+
+#: sabnzbd/nzbqueue.py:82 [Warning message] # sabnzbd/postproc.py:96 [Warning message]
+msgid "Old queue detected, use Status->Repair to convert the queue"
+msgstr ""
+
+#: sabnzbd/nzbqueue.py:89 [Error message]
+msgid "Incompatible queuefile found, cannot proceed"
+msgstr ""
+
+#: sabnzbd/nzbqueue.py:95 [Error message]
+msgid "Error loading %s, corrupt file detected"
+msgstr ""
+
+#: sabnzbd/nzbqueue.py:244 [Error message]
+msgid "Failed to restart NZB after pre-check (%s)"
+msgstr ""
+
+#: sabnzbd/nzbqueue.py:319 [Error message]
+msgid "Error while adding %s, removing"
+msgstr ""
+
+#: sabnzbd/nzbqueue.py:429
+msgid "NZB added to queue"
+msgstr ""
+
+#: sabnzbd/nzbqueue.py:829 [Warning message]
+msgid "%s -> Unknown encoding"
+msgstr ""
+
+#: sabnzbd/nzbstuff.py:471 [Warning message]
+msgid "File %s is empty, skipping"
+msgstr ""
+
+#: sabnzbd/nzbstuff.py:516 [Warning message]
+msgid "Failed to import %s files from %s"
+msgstr ""
+
+#: sabnzbd/nzbstuff.py:718 [Warning message]
+msgid "Incomplete NZB file %s"
+msgstr ""
+
+#: sabnzbd/nzbstuff.py:720 [Warning message] # sabnzbd/nzbstuff.py:724 [Warning message]
+msgid "Invalid NZB file %s, skipping (reason=%s, line=%s)"
+msgstr ""
+
+#: sabnzbd/nzbstuff.py:743 # sabnzbd/nzbstuff.py:745
+msgid "Empty NZB file %s"
+msgstr ""
+
+#: sabnzbd/nzbstuff.py:816 [Warning message]
+msgid "Ignoring duplicate NZB \"%s\""
+msgstr ""
+
+#: sabnzbd/nzbstuff.py:822 [Warning message]
+msgid "Pausing duplicate NZB \"%s\""
+msgstr ""
+
+#: sabnzbd/nzbstuff.py:985
+msgid "Aborted, cannot be completed"
+msgstr ""
+
+#: sabnzbd/nzbstuff.py:1076 # sabnzbd/skintext.py:771
+msgid "DUPLICATE"
+msgstr ""
+
+#: sabnzbd/nzbstuff.py:1078 [Queue indicator for encrypted job] # sabnzbd/skintext.py:769
+msgid "ENCRYPTED"
+msgstr ""
+
+#: sabnzbd/nzbstuff.py:1080 # sabnzbd/skintext.py:773
+msgid "TOO LARGE"
+msgstr ""
+
+#: sabnzbd/nzbstuff.py:1082 # sabnzbd/skintext.py:770
+msgid "INCOMPLETE"
+msgstr ""
+
+#: sabnzbd/nzbstuff.py:1084 # sabnzbd/skintext.py:772
+msgid "UNWANTED"
+msgstr ""
+
+#: sabnzbd/nzbstuff.py:1086 # sabnzbd/skintext.py:774
+msgid "FILTERED"
+msgstr ""
+
+#: sabnzbd/nzbstuff.py:1090 # sabnzbd/skintext.py:775
+msgid "WAIT %s sec"
+msgstr ""
+
+#: sabnzbd/nzbstuff.py:1185
+msgid "Downloaded in %s at an average of %sB/s"
+msgstr ""
+
+#: sabnzbd/nzbstuff.py:1186 # sabnzbd/skintext.py:738 [Job details page, file age column header] # sabnzbd/skintext.py:934
+msgid "Age"
+msgstr ""
+
+#: sabnzbd/nzbstuff.py:1194
+msgid "%s articles were malformed"
+msgstr ""
+
+#: sabnzbd/nzbstuff.py:1196
+msgid "%s articles were missing"
+msgstr ""
+
+#: sabnzbd/nzbstuff.py:1198
+msgid "%s articles had non-matching duplicates"
+msgstr ""
+
+#: sabnzbd/nzbstuff.py:1200
+msgid "%s articles were removed"
+msgstr ""
+
+#: sabnzbd/nzbstuff.py:1245 [Error message]
+msgid "Error importing %s"
+msgstr ""
+
+#: sabnzbd/osxmenu.py:136 # sabnzbd/osxmenu.py:444 # sabnzbd/osxmenu.py:452
+#: sabnzbd/skintext.py:276 [Footer: indicator of warnings] # sabnzbd/skintext.py:924
+msgid "Warnings"
+msgstr ""
+
+#: sabnzbd/osxmenu.py:148 # sabnzbd/osxmenu.py:488 # sabnzbd/sabtray.py:87
+#: sabnzbd/sabtraylinux.py:94 # sabnzbd/skintext.py:914
+msgid "Idle"
+msgstr ""
+
+#: sabnzbd/osxmenu.py:156
+msgid "Configuration"
+msgstr ""
+
+#: sabnzbd/osxmenu.py:166 # sabnzbd/skintext.py:147 [Main menu item] # sabnzbd/skintext.py:490
+msgid "Queue"
+msgstr ""
+
+#: sabnzbd/osxmenu.py:174 # sabnzbd/skintext.py:222 [Queue page button]
+msgid "Purge Queue"
+msgstr ""
+
+#: sabnzbd/osxmenu.py:184 # sabnzbd/skintext.py:148 [Main menu item]
+msgid "History"
+msgstr ""
+
+#: sabnzbd/osxmenu.py:192 # sabnzbd/skintext.py:236 [History page button] # sabnzbd/skintext.py:809
+msgid "Purge History"
+msgstr ""
+
+#: sabnzbd/osxmenu.py:205
+msgid "Limit Speed"
+msgstr ""
+
+#: sabnzbd/osxmenu.py:225 # sabnzbd/sabtray.py:82 # sabnzbd/sabtraylinux.py:113
+#: sabnzbd/skintext.py:56 [#: Config->Scheduler] # sabnzbd/skintext.py:179 [Pause downloading] # sabnzbd/skintext.py:435 [Three way switch for duplicates]
+#: sabnzbd/skintext.py:572 [Config->Scheduling]
+msgid "Pause"
+msgstr ""
+
+#: sabnzbd/osxmenu.py:231
+msgid "min."
+msgstr ""
+
+#: sabnzbd/osxmenu.py:242 # sabnzbd/sabtray.py:84 # sabnzbd/sabtraylinux.py:111
+#: sabnzbd/skintext.py:55 [#: Config->Scheduler] # sabnzbd/skintext.py:180 [Resume downloading] # sabnzbd/skintext.py:571 [Config->Scheduling]
+msgid "Resume"
+msgstr ""
+
+#: sabnzbd/osxmenu.py:253 # sabnzbd/skintext.py:63 [#: Config->Scheduler]
+msgid "Scan watched folder"
+msgstr ""
+
+#: sabnzbd/osxmenu.py:261 # sabnzbd/sabtray.py:90 # sabnzbd/sabtraylinux.py:108
+msgid "Read all RSS feeds"
+msgstr ""
+
+#: sabnzbd/osxmenu.py:275 # sabnzbd/osxmenu.py:629
+msgid "Complete Folder"
+msgstr ""
+
+#: sabnzbd/osxmenu.py:280 # sabnzbd/osxmenu.py:630
+msgid "Incomplete Folder"
+msgstr ""
+
+#: sabnzbd/osxmenu.py:294 # sabnzbd/sabtray.py:81
+msgid "Troubleshoot"
+msgstr ""
+
+#: sabnzbd/osxmenu.py:296 # sabnzbd/osxmenu.py:297 # sabnzbd/sabtray.py:85
+#: sabnzbd/sabtraylinux.py:114 # sabnzbd/sabtraylinux.py:170
+#: sabnzbd/skintext.py:58 [#: Config->Scheduler] # sabnzbd/skintext.py:299 # sabnzbd/skintext.py:574 [Config->Scheduling]
+msgid "Restart"
+msgstr ""
+
+#: sabnzbd/osxmenu.py:298 # sabnzbd/sabtray.py:86
+msgid "Restart without login"
+msgstr ""
+
+#: sabnzbd/osxmenu.py:312
+msgid "Quit"
+msgstr ""
+
+#: sabnzbd/osxmenu.py:367
+msgid "Queue First 10 Items"
+msgstr ""
+
+#: sabnzbd/osxmenu.py:386 # sabnzbd/osxmenu.py:428
+msgid "Empty"
+msgstr ""
+
+#: sabnzbd/osxmenu.py:404
+msgid "History Last 10 Items"
+msgstr ""
+
+#: sabnzbd/osxmenu.py:549
+msgid "New release available"
+msgstr ""
+
+#: sabnzbd/osxmenu.py:581
+msgid "Go to wizard"
+msgstr ""
+
+#: sabnzbd/osxmenu.py:731 # sabnzbd/osxmenu.py:734 # sabnzbd/osxmenu.py:742
+#: sabnzbd/osxmenu.py:745 # sabnzbd/osxmenu.py:751 # sabnzbd/osxmenu.py:754
+#: sabnzbd/osxmenu.py:775
+msgid "Stopping..."
+msgstr ""
+
+#: sabnzbd/panic.py:49
+msgid "Problem with"
+msgstr ""
+
+#: sabnzbd/panic.py:65
+msgid ""
+"\n"
+"    SABnzbd is not compatible with some software firewalls.<br>\n"
+"    %s<br>\n"
+"    Sorry, but we cannot solve this incompatibility right now.<br>\n"
+"    Please file a complaint at your firewall supplier.<br>\n"
+"    <br>\n"
+msgstr ""
+
+#: sabnzbd/panic.py:75
+msgid ""
+"\n"
+"    SABnzbd needs a free tcp/ip port for its internal web server.<br>\n"
+"    Port %s on %s was tried , but it is not available.<br>\n"
+"    Some other software uses the port or SABnzbd is already running.<br>\n"
+"    <br>\n"
+"    Please restart SABnzbd with a different port number."
+msgstr ""
+
+#: sabnzbd/panic.py:86 # sabnzbd/panic.py:101
+msgid "If you get this error message again, please try a different number.<br>"
+msgstr ""
+
+#: sabnzbd/panic.py:90
+msgid ""
+"\n"
+"    SABnzbd needs a free tcp/ip port for its internal web server.<br>\n"
+"    Port %s on %s was tried , but the account used for SABnzbd has no permission to use it.<br>\n"
+"    On OSX and Linux systems, normal users must use ports above 1023.<br>\n"
+"    <br>\n"
+"    Please restart SABnzbd with a different port number."
+msgstr ""
+
+#: sabnzbd/panic.py:105
+msgid ""
+"\n"
+"    SABnzbd needs a valid host address for its internal web server.<br>\n"
+"    You have specified an invalid address.<br>\n"
+"    Safe values are <b>localhost</b> and <b>0.0.0.0</b><br>\n"
+"    <br>\n"
+"    Please restart SABnzbd with a proper host address."
+msgstr ""
+
+#: sabnzbd/panic.py:120
+msgid ""
+"\n"
+"    SABnzbd detected saved data from an other SABnzbd version<br>\n"
+"    but cannot re-use the data of the other program.<br><br>\n"
+"    You may want to finish your queue first with the other program.<br><br>\n"
+"    After that, start this program with the \"--clean\" option.<br>\n"
+"    This will erase the current queue and history!<br>\n"
+"    SABnzbd read the file \"%s\"."
+msgstr ""
+
+#: sabnzbd/panic.py:136
+msgid ""
+"\n"
+"    SABnzbd cannot find its web interface files in %s.<br>\n"
+"    Please install the program again.<br>\n"
+"    <br>\n"
+msgstr ""
+
+#: sabnzbd/panic.py:144
+msgid "SABnzbd detected a fatal error:"
+msgstr ""
+
+#: sabnzbd/panic.py:148
+msgid ""
+"\n"
+"    SABnzbd detected a queue from an older release.<br><br>\n"
+"    You can convert the queue by clicking \"Repair\" in Status-&gt;\"Queue Repair\".<br><br>\n"
+"    You may choose to stop SABnzbd and finish the queue with the older program.<br><br>\n"
+"    Click OK to proceed to SABnzbd"
+msgstr ""
+
+#: sabnzbd/panic.py:153
+msgid "OK"
+msgstr ""
+
+#: sabnzbd/panic.py:157
+msgid ""
+"\n"
+"    SABnzbd detected that the file sqlite3.dll is missing.<br><br>\n"
+"    Some poorly designed virus-scanners remove this file.<br>\n"
+"    Please check your virus-scanner, try to re-install SABnzbd and complain to your virus-scanner vendor.<br>\n"
+"    <br>\n"
+msgstr ""
+
+#: sabnzbd/panic.py:168
+msgid "Press Startkey+R and type the line (example):"
+msgstr ""
+
+#: sabnzbd/panic.py:171
+msgid "Open a Terminal window and type the line (example):"
+msgstr ""
+
+#: sabnzbd/panic.py:191
+msgid "It is likely that you are using ZoneAlarm on Vista.<br>"
+msgstr ""
+
+#: sabnzbd/panic.py:202
+msgid "Program did not start!"
+msgstr ""
+
+#: sabnzbd/panic.py:230 [Error message]
+msgid "You have no permission to use port %s"
+msgstr ""
+
+#: sabnzbd/panic.py:251
+msgid "Fatal error"
+msgstr ""
+
+#: sabnzbd/panic.py:277 [Warning message]
+msgid "Cannot launch the browser, probably not found"
+msgstr ""
+
+#: sabnzbd/panic.py:283
+msgid "Access denied"
+msgstr ""
+
+#: sabnzbd/panic.py:284
+msgid "Error %s: You need to provide a valid username and password."
+msgstr ""
+
+#: sabnzbd/postproc.py:126 [Error message]
+msgid "Failed to remove nzo from postproc queue (id)"
+msgstr ""
+
+#: sabnzbd/postproc.py:261
+msgid "Download might fail, only %s of required %s available"
+msgstr ""
+
+#: sabnzbd/postproc.py:263
+msgid "Download failed - Not on your server(s)"
+msgstr ""
+
+#: sabnzbd/postproc.py:290
+msgid "Path exceeds 260, repair by \"par2\" is not possible"
+msgstr ""
+
+#: sabnzbd/postproc.py:334
+msgid "Cannot create final folder %s"
+msgstr ""
+
+#: sabnzbd/postproc.py:359
+msgid "No post-processing because of failed verification"
+msgstr ""
+
+#: sabnzbd/postproc.py:367
+msgid "Moving"
+msgstr ""
+
+#: sabnzbd/postproc.py:398
+msgid "Sent %s to queue"
+msgstr ""
+
+#: sabnzbd/postproc.py:412 [Error message]
+msgid "Error renaming \"%s\" to \"%s\""
+msgstr ""
+
+#: sabnzbd/postproc.py:437
+msgid "Failed to move files"
+msgstr ""
+
+#: sabnzbd/postproc.py:445
+msgid "Running script"
+msgstr ""
+
+#: sabnzbd/postproc.py:446
+msgid "Running user script %s"
+msgstr ""
+
+#: sabnzbd/postproc.py:456
+msgid "Ran %s"
+msgstr ""
+
+#: sabnzbd/postproc.py:466
+msgid "Script exit code is %s"
+msgstr ""
+
+#: sabnzbd/postproc.py:485 # sabnzbd/skintext.py:807
+msgid "More"
+msgstr ""
+
+#: sabnzbd/postproc.py:489
+msgid "View script output"
+msgstr ""
+
+#: sabnzbd/postproc.py:511
+msgid "Download Completed"
+msgstr ""
+
+#: sabnzbd/postproc.py:514 # sabnzbd/postproc.py:523
+msgid "Download Failed"
+msgstr ""
+
+#: sabnzbd/postproc.py:518 [Error message]
+msgid "Post Processing Failed for %s (%s)"
+msgstr ""
+
+#: sabnzbd/postproc.py:521
+msgid "see logfile"
+msgstr ""
+
+#: sabnzbd/postproc.py:522
+msgid "PostProcessing was aborted (%s)"
+msgstr ""
+
+#: sabnzbd/postproc.py:553 [Error message]
+msgid "Cleanup of %s failed."
+msgstr ""
+
+#: sabnzbd/postproc.py:563 [Error message]
+msgid "Error removing workdir (%s)"
+msgstr ""
+
+#: sabnzbd/postproc.py:577
+msgid "Post-processing"
+msgstr ""
+
+#: sabnzbd/postproc.py:612
+msgid "[%s] No par2 sets"
+msgstr ""
+
+#: sabnzbd/postproc.py:644
+msgid "Trying SFV verification"
+msgstr ""
+
+#: sabnzbd/postproc.py:647
+msgid "Some files failed to verify against \"%s\""
+msgstr ""
+
+#: sabnzbd/postproc.py:653
+msgid "Verified successfully using SFV files"
+msgstr ""
+
+#: sabnzbd/postproc.py:707 [Error message] # sabnzbd/postproc.py:783 [Error message]
+msgid "Removing %s failed"
+msgstr ""
+
+#: sabnzbd/powersup.py:38 [Error message]
+msgid "Failed to hibernate system"
+msgstr ""
+
+#: sabnzbd/powersup.py:48 [Error message] # sabnzbd/powersup.py:89 [Error message]
+msgid "Failed to standby system"
+msgstr ""
+
+#: sabnzbd/powersup.py:78 [Error message]
+msgid "Error while shutting down system"
+msgstr ""
+
+#: sabnzbd/rating.py:130 [Warning message]
+msgid "Ratings server requires secure connection"
+msgstr ""
+
+#: sabnzbd/rating.py:195 [Warning message]
+msgid "Indexer id (%s) not found for ratings file"
+msgstr ""
+
+#: sabnzbd/rss.py:312 [Error message] # sabnzbd/rss.py:314
+msgid "Incorrect RSS feed description \"%s\""
+msgstr ""
+
+#: sabnzbd/rss.py:374 # sabnzbd/rss.py:395
+msgid "Failed to retrieve RSS from %s: %s"
+msgstr ""
+
+#: sabnzbd/rss.py:380
+msgid "Do not have valid authentication for feed %s"
+msgstr ""
+
+#: sabnzbd/rss.py:384
+msgid "Server side error (server code %s); could not get %s on %s"
+msgstr ""
+
+#: sabnzbd/rss.py:392 # sabnzbd/urlgrabber.py:119
+msgid "Server %s uses an untrusted HTTPS certificate"
+msgstr ""
+
+#: sabnzbd/rss.py:399
+msgid "RSS Feed %s was empty"
+msgstr ""
+
+#: sabnzbd/rss.py:426 # sabnzbd/rss.py:428
+msgid "Incompatible feed"
+msgstr ""
+
+#: sabnzbd/rss.py:722 [Warning message]
+msgid "Empty RSS entry found (%s)"
+msgstr ""
+
+#: sabnzbd/sabtray.py:79 # sabnzbd/sabtraylinux.py:106
+msgid "Show interface"
+msgstr ""
+
+#: sabnzbd/sabtray.py:80 # sabnzbd/sabtraylinux.py:107
+msgid "Open complete folder"
+msgstr ""
+
+#: sabnzbd/sabtray.py:83 # sabnzbd/sabtraylinux.py:115
+#: sabnzbd/sabtraylinux.py:175 # sabnzbd/skintext.py:57 [#: Config->Scheduler] # sabnzbd/skintext.py:178 [Shutdown SABnzbd]
+#: sabnzbd/skintext.py:573 [Config->Scheduling]
+msgid "Shutdown"
+msgstr ""
+
+#: sabnzbd/sabtray.py:89 # sabnzbd/sabtraylinux.py:91 # sabnzbd/skintext.py:887
+msgid "Remaining"
+msgstr ""
+
+#: sabnzbd/sabtraylinux.py:105 # sabnzbd/skintext.py:743 # sabnzbd/skintext.py:843
+msgid "Add NZB"
+msgstr ""
+
+#: sabnzbd/scheduler.py:85 [Warning message]
+msgid "Bad schedule %s at %s:%s"
+msgstr ""
+
+#: sabnzbd/scheduler.py:152 [Warning message]
+msgid "Unknown action: %s"
+msgstr ""
+
+#: sabnzbd/scheduler.py:346 [Warning message] # sabnzbd/scheduler.py:351 [Warning message]
+msgid "Schedule for non-existing server %s"
+msgstr ""
+
+#: sabnzbd/skintext.py:26 [Queue status "download"] # sabnzbd/skintext.py:188 [Post processing pick list] # sabnzbd/skintext.py:595 [Config->RSS button "download item"]
+msgid "Download"
+msgstr ""
+
+#: sabnzbd/skintext.py:28 [PP phase "filejoin"]
+msgid "Join files"
+msgstr ""
+
+#: sabnzbd/skintext.py:29 [PP phase "unpack"]
+msgid "Unpack"
+msgstr ""
+
+#: sabnzbd/skintext.py:30 [PP phase "script"] # sabnzbd/skintext.py:186
+msgid "Script"
+msgstr ""
+
+#: sabnzbd/skintext.py:31 [PP Source of the NZB (path or URL)] # sabnzbd/skintext.py:122 [Where to find the SABnzbd sourcecode]
+msgid "Source"
+msgstr ""
+
+#: sabnzbd/skintext.py:32 [PP Distribution over servers] # sabnzbd/skintext.py:159 [Main menu item]
+msgid "Servers"
+msgstr ""
+
+#: sabnzbd/skintext.py:33 [PP Failure message]
+msgid "Failure"
+msgstr ""
+
+#: sabnzbd/skintext.py:35 [PP status] # sabnzbd/skintext.py:242 [History: job status]
+msgid "Completed"
+msgstr ""
+
+#: sabnzbd/skintext.py:36 [PP status] # sabnzbd/skintext.py:919
+msgid "Failed"
+msgstr ""
+
+#: sabnzbd/skintext.py:37 [Queue and PP status]
+msgid "Waiting"
+msgstr ""
+
+#: sabnzbd/skintext.py:39 [PP status]
+msgid "Repairing..."
+msgstr ""
+
+#: sabnzbd/skintext.py:40 [PP status]
+msgid "Extracting..."
+msgstr ""
+
+#: sabnzbd/skintext.py:41 [PP status]
+msgid "Moving..."
+msgstr ""
+
+#: sabnzbd/skintext.py:42 [PP status]
+msgid "Running script..."
+msgstr ""
+
+#: sabnzbd/skintext.py:43 [PP status]
+msgid "Fetching extra blocks..."
+msgstr ""
+
+#: sabnzbd/skintext.py:44 [PP status]
+msgid "Quick Check..."
+msgstr ""
+
+#: sabnzbd/skintext.py:45 [PP status]
+msgid "Verifying..."
+msgstr ""
+
+#: sabnzbd/skintext.py:46 [Pseudo-PP status, in reality used for Queue-status] # sabnzbd/skintext.py:913
+msgid "Downloading"
+msgstr ""
+
+#: sabnzbd/skintext.py:47 [PP status]
+msgid "Checking"
+msgstr ""
+
+#: sabnzbd/skintext.py:49 [#: Config->Scheduler] # sabnzbd/skintext.py:566 [Config->Scheduling]
+msgid "Frequency"
+msgstr ""
+
+#: sabnzbd/skintext.py:50 [#: Config->Scheduler] # sabnzbd/skintext.py:567 [Config->Scheduling] # sabnzbd/skintext.py:740 [Job details page, section header]
+msgid "Action"
+msgstr ""
+
+#: sabnzbd/skintext.py:51 [#: Config->Scheduler] # sabnzbd/skintext.py:568 [Config->Scheduling]
+msgid "Arguments"
+msgstr ""
+
+#: sabnzbd/skintext.py:52 [#: Config->Scheduler]
+msgid "Task"
+msgstr ""
+
+#: sabnzbd/skintext.py:53 [#: Config->Scheduler]
+msgid "disable server"
+msgstr ""
+
+#: sabnzbd/skintext.py:54 [#: Config->Scheduler]
+msgid "enable server"
+msgstr ""
+
+#: sabnzbd/skintext.py:59 [#: Config->Scheduler]
+msgid "Speedlimit"
+msgstr ""
+
+#: sabnzbd/skintext.py:60 [#: Config->Scheduler]
+msgid "Pause All"
+msgstr ""
+
+#: sabnzbd/skintext.py:61 [#: Config->Scheduler]
+msgid "Pause post-processing"
+msgstr ""
+
+#: sabnzbd/skintext.py:62 [#: Config->Scheduler]
+msgid "Resume post-processing"
+msgstr ""
+
+#: sabnzbd/skintext.py:64 [#: Config->Scheduler]
+msgid "Read RSS feeds"
+msgstr ""
+
+#: sabnzbd/skintext.py:65 [Config->Scheduler]
+msgid "Remove failed jobs"
+msgstr ""
+
+#: sabnzbd/skintext.py:66 [Config->Scheduler]
+msgid "Remove completed jobs"
+msgstr ""
+
+#: sabnzbd/skintext.py:67 [Config->Scheduler]
+msgid "Pause low prioirty jobs"
+msgstr ""
+
+#: sabnzbd/skintext.py:68 [Config->Scheduler]
+msgid "Pause normal prioirty jobs"
+msgstr ""
+
+#: sabnzbd/skintext.py:69 [Config->Scheduler]
+msgid "Pause high prioirty jobs"
+msgstr ""
+
+#: sabnzbd/skintext.py:70 [Config->Scheduler]
+msgid "Resume low prioirty jobs"
+msgstr ""
+
+#: sabnzbd/skintext.py:71 [Config->Scheduler]
+msgid "Resume normal prioirty jobs"
+msgstr ""
+
+#: sabnzbd/skintext.py:72 [Config->Scheduler]
+msgid "Resume high prioirty jobs"
+msgstr ""
+
+#: sabnzbd/skintext.py:73 [Config->Scheduler]
+msgid "Enable quota management"
+msgstr ""
+
+#: sabnzbd/skintext.py:74 [Config->Scheduler]
+msgid "Disable quota management"
+msgstr ""
+
+#: sabnzbd/skintext.py:76 [Prowl priority] # sabnzbd/skintext.py:83 [Prowl priority] # sabnzbd/skintext.py:433 [Three way switch for duplicates]
+#: sabnzbd/skintext.py:484
+msgid "Off"
+msgstr ""
+
+#: sabnzbd/skintext.py:77 [Prowl priority]
+msgid "Very Low"
+msgstr ""
+
+#: sabnzbd/skintext.py:78 [Prowl priority]
+msgid "Moderate"
+msgstr ""
+
+#: sabnzbd/skintext.py:79 [Prowl priority] # sabnzbd/skintext.py:196 [Priority pick list]
+msgid "Normal"
+msgstr ""
+
+#: sabnzbd/skintext.py:80 [Prowl priority] # sabnzbd/skintext.py:85 [Prowl priority] # sabnzbd/skintext.py:197 [Priority pick list]
+msgid "High"
+msgstr ""
+
+#: sabnzbd/skintext.py:81 [Prowl priority]
+msgid "Emergency"
+msgstr ""
+
+#: sabnzbd/skintext.py:84 [Prowl priority] # sabnzbd/skintext.py:198 [Priority pick list]
+msgid "Low"
+msgstr ""
+
+#: sabnzbd/skintext.py:86 [Prowl priority]
+msgid "Confirm"
+msgstr ""
+
+#: sabnzbd/skintext.py:91 [Megabytes]
+msgid "MB"
+msgstr ""
+
+#: sabnzbd/skintext.py:92 [Gigabytes]
+msgid "GB"
+msgstr ""
+
+#: sabnzbd/skintext.py:94 [One hour]
+msgid "hour"
+msgstr ""
+
+#: sabnzbd/skintext.py:95 [Multiple hours]
+msgid "hours"
+msgstr ""
+
+#: sabnzbd/skintext.py:96 [One minute]
+msgid "min"
+msgstr ""
+
+#: sabnzbd/skintext.py:97 [Multiple minutes]
+msgid "mins"
+msgstr ""
+
+#: sabnzbd/skintext.py:98 [One second]
+msgid "sec"
+msgstr ""
+
+#: sabnzbd/skintext.py:99 [Multiple seconds]
+msgid "seconds"
+msgstr ""
+
+#: sabnzbd/skintext.py:100
+msgid "day"
+msgstr ""
+
+#: sabnzbd/skintext.py:101
+msgid "days"
+msgstr ""
+
+#: sabnzbd/skintext.py:102
+msgid "week"
+msgstr ""
+
+#: sabnzbd/skintext.py:103
+msgid "Month"
+msgstr ""
+
+#: sabnzbd/skintext.py:104
+msgid "Year"
+msgstr ""
+
+#: sabnzbd/skintext.py:112
+msgid "Day of month"
+msgstr ""
+
+#: sabnzbd/skintext.py:113
+msgid "This week"
+msgstr ""
+
+#: sabnzbd/skintext.py:114 # sabnzbd/skintext.py:763
+msgid "This month"
+msgstr ""
+
+#: sabnzbd/skintext.py:115 # sabnzbd/skintext.py:762
+msgid "Today"
+msgstr ""
+
+#: sabnzbd/skintext.py:116 # sabnzbd/skintext.py:764
+msgid "Total"
+msgstr ""
+
+#: sabnzbd/skintext.py:117
+msgid "on"
+msgstr ""
+
+#: sabnzbd/skintext.py:119 [Config: startup parameters of SABnzbd]
+msgid "Parameters"
+msgstr ""
+
+#: sabnzbd/skintext.py:120
+msgid "Python Version"
+msgstr ""
+
+#: sabnzbd/skintext.py:121 [Home page of the SABnzbd project]
+msgid "Home page"
+msgstr ""
+
+#: sabnzbd/skintext.py:123 [Used in "IRC or IRC-Webaccess"]
+msgid "or"
+msgstr ""
+
+#: sabnzbd/skintext.py:124 # sabnzbd/skintext.py:538 [Server hostname or IP]
+msgid "Host"
+msgstr ""
+
+#: sabnzbd/skintext.py:125
+msgid "Comment"
+msgstr ""
+
+#: sabnzbd/skintext.py:126
+msgid "Send"
+msgstr ""
+
+#: sabnzbd/skintext.py:127
+msgid "Cancel"
+msgstr ""
+
+#: sabnzbd/skintext.py:128
+msgid "Other"
+msgstr ""
+
+#: sabnzbd/skintext.py:129
+msgid "Report"
+msgstr ""
+
+#: sabnzbd/skintext.py:130
+msgid "Video"
+msgstr ""
+
+#: sabnzbd/skintext.py:131
+msgid "Audio"
+msgstr ""
+
+#: sabnzbd/skintext.py:132
+msgid "Not used"
+msgstr ""
+
+#: sabnzbd/skintext.py:133
+msgid "or less"
+msgstr ""
+
+#: sabnzbd/skintext.py:134
+msgid "Log in"
+msgstr ""
+
+#: sabnzbd/skintext.py:135
+msgid "Log out"
+msgstr ""
+
+#: sabnzbd/skintext.py:136
+msgid "Remember me"
+msgstr ""
+
+#: sabnzbd/skintext.py:139 [SABnzbd's theme line]
+msgid "The automatic usenet download tool"
+msgstr ""
+
+#: sabnzbd/skintext.py:140 ["Save" button]
+msgid "Save"
+msgstr ""
+
+#: sabnzbd/skintext.py:141 ["Queued" used to show amount of jobs]
+msgid "Queued"
+msgstr ""
+
+#: sabnzbd/skintext.py:142 [Used in confirmation popups] # sabnzbd/skintext.py:810 # sabnzbd/skintext.py:811
+#: sabnzbd/skintext.py:812 # sabnzbd/skintext.py:836
+msgid "Are you sure?"
+msgstr ""
+
+#: sabnzbd/skintext.py:143 [Used in confirmation popups]
+msgid "Delete all downloaded files?"
+msgstr ""
+
+#: sabnzbd/skintext.py:146 [Main menu item]
+msgid "Home"
+msgstr ""
+
+#: sabnzbd/skintext.py:149 [Main menu item]
+msgid "Config"
+msgstr ""
+
+#: sabnzbd/skintext.py:150 [Main menu item] # sabnzbd/skintext.py:244 [History table header]
+msgid "Status"
+msgstr ""
+
+#: sabnzbd/skintext.py:151 [Main menu item]
+msgid "Help"
+msgstr ""
+
+#: sabnzbd/skintext.py:152 [Main menu item]
+msgid "Wiki"
+msgstr ""
+
+#: sabnzbd/skintext.py:153 [Main menu item]
+msgid "Forum"
+msgstr ""
+
+#: sabnzbd/skintext.py:154 [Main menu item]
+msgid "IRC"
+msgstr ""
+
+#: sabnzbd/skintext.py:155 [Main menu item]
+msgid "Issues"
+msgstr ""
+
+#: sabnzbd/skintext.py:156 [Main menu item] # sabnzbd/skintext.py:488
+msgid "General"
+msgstr ""
+
+#: sabnzbd/skintext.py:157 [Main menu item]
+msgid "Folders"
+msgstr ""
+
+#: sabnzbd/skintext.py:158 [Main menu item] # sabnzbd/skintext.py:722
+msgid "Switches"
+msgstr ""
+
+#: sabnzbd/skintext.py:160 [Main menu item]
+msgid "Scheduling"
+msgstr ""
+
+#: sabnzbd/skintext.py:161 [Main menu item]
+msgid "RSS"
+msgstr ""
+
+#: sabnzbd/skintext.py:162 [Main menu item]
+msgid "Notifications"
+msgstr ""
+
+#: sabnzbd/skintext.py:163 [Main menu item]
+msgid "Email"
+msgstr ""
+
+#: sabnzbd/skintext.py:164 [Main menu item] # sabnzbd/skintext.py:560
+msgid "Categories"
+msgstr ""
+
+#: sabnzbd/skintext.py:165 [Main menu item]
+msgid "Sorting"
+msgstr ""
+
+#: sabnzbd/skintext.py:166 [Main menu item]
+msgid "Special"
+msgstr ""
+
+#: sabnzbd/skintext.py:169
+msgid "Download Dir"
+msgstr ""
+
+#: sabnzbd/skintext.py:170
+msgid "PAUSED"
+msgstr ""
+
+#: sabnzbd/skintext.py:171
+msgid "Cached %s articles (%s)"
+msgstr ""
+
+#: sabnzbd/skintext.py:172
+msgid "Sysload"
+msgstr ""
+
+#: sabnzbd/skintext.py:173
+msgid "WARNINGS"
+msgstr ""
+
+#: sabnzbd/skintext.py:174
+msgid "New release %s available at"
+msgstr ""
+
+#: sabnzbd/skintext.py:177
+msgid "Are you sure you want to shutdown SABnzbd?"
+msgstr ""
+
+#: sabnzbd/skintext.py:181 [Add NZB to queue (button)] # sabnzbd/skintext.py:182 [Add NZB to queue (header)]
+msgid "Add"
+msgstr ""
+
+#: sabnzbd/skintext.py:183 [Add NZB file to queue (header]
+msgid "Add File"
+msgstr ""
+
+#: sabnzbd/skintext.py:184 [Job category]
+msgid "Category"
+msgstr ""
+
+#: sabnzbd/skintext.py:185 # sabnzbd/skintext.py:213 [Queue page table column header]
+msgid "Processing"
+msgstr ""
+
+#: sabnzbd/skintext.py:187 # sabnzbd/skintext.py:546 [Server priority]
+msgid "Priority"
+msgstr ""
+
+#: sabnzbd/skintext.py:189 [Post processing pick list]
+msgid "+Repair"
+msgstr ""
+
+#: sabnzbd/skintext.py:190 [Post processing pick list]
+msgid "+Unpack"
+msgstr ""
+
+#: sabnzbd/skintext.py:191 [Post processing pick list]
+msgid "+Delete"
+msgstr ""
+
+#: sabnzbd/skintext.py:192 [Post processing pick list: abbreviation for "+Repair"]
+msgid "R"
+msgstr ""
+
+#: sabnzbd/skintext.py:193 [Post processing pick list: abbreviation for "+Unpack"]
+msgid "U"
+msgstr ""
+
+#: sabnzbd/skintext.py:194 [Post processing pick list: abbreviation for "+Delete"]
+msgid "D"
+msgstr ""
+
+#: sabnzbd/skintext.py:195 [Priority pick list]
+msgid "Force"
+msgstr ""
+
+#: sabnzbd/skintext.py:200 [Priority pick list]
+msgid "Stop"
+msgstr ""
+
+#: sabnzbd/skintext.py:201 [Add NZB Dialog]
+msgid "Enter URL"
+msgstr ""
+
+#: sabnzbd/skintext.py:204 [Queue page button]
+msgid "Hide files"
+msgstr ""
+
+#: sabnzbd/skintext.py:205 [Queue page button]
+msgid "Show files"
+msgstr ""
+
+#: sabnzbd/skintext.py:206 [Queue page selection menu] # sabnzbd/skintext.py:759
+msgid "On queue finish"
+msgstr ""
+
+#: sabnzbd/skintext.py:207 [Queue page end-of-queue action]
+msgid "Shutdown PC"
+msgstr ""
+
+#: sabnzbd/skintext.py:208 [Queue page end-of-queue action]
+msgid "Standby PC"
+msgstr ""
+
+#: sabnzbd/skintext.py:209 [Queue page end-of-queue action]
+msgid "Hibernate PC"
+msgstr ""
+
+#: sabnzbd/skintext.py:210 [Queue page end-of-queue action]
+msgid "Shutdown SABnzbd"
+msgstr ""
+
+#: sabnzbd/skintext.py:211 [Queue page selection menu or entry box]
+msgid "Speed Limit"
+msgstr ""
+
+#: sabnzbd/skintext.py:212 [Queue page button or entry box]
+msgid "Pause for"
+msgstr ""
+
+#: sabnzbd/skintext.py:214 [Queue page table column header] # sabnzbd/skintext.py:581 [Config->RSS table column header]
+msgid "Order"
+msgstr ""
+
+#: sabnzbd/skintext.py:215 [Queue page table column header] # sabnzbd/skintext.py:727 [Job details page]
+msgid "Name"
+msgstr ""
+
+#: sabnzbd/skintext.py:216 [Queue page table column header, "estimated time of arrival"]
+msgid "ETA"
+msgstr ""
+
+#: sabnzbd/skintext.py:217 [Queue page table column header, "age of the NZB"]
+msgid "AGE"
+msgstr ""
+
+#: sabnzbd/skintext.py:218 [Queue page table, "Delete" button]
+msgid "Del"
+msgstr ""
+
+#: sabnzbd/skintext.py:219 [Queue page button] # sabnzbd/skintext.py:806
+msgid "Retry"
+msgstr ""
+
+#: sabnzbd/skintext.py:220 [Queue end-of-queue selection box]
+msgid "Actions"
+msgstr ""
+
+#: sabnzbd/skintext.py:221 [Queue page table, script selection menu]
+msgid "Scripts"
+msgstr ""
+
+#: sabnzbd/skintext.py:223 [Confirmation popup]
+msgid "Delete all items from the queue?"
+msgstr ""
+
+#: sabnzbd/skintext.py:224 [Queue page button]
+msgid "Purge NZBs"
+msgstr ""
+
+#: sabnzbd/skintext.py:225 [Queue page button]
+msgid "Purge NZBs & Delete Files"
+msgstr ""
+
+#: sabnzbd/skintext.py:226 [Retry all failed jobs dialog box]
+msgid "Retry all failed jobs"
+msgstr ""
+
+#: sabnzbd/skintext.py:227 [Queue page button]
+msgid "Remove NZB"
+msgstr ""
+
+#: sabnzbd/skintext.py:228 [Queue page button] # sabnzbd/skintext.py:794
+msgid "Remove NZB & Delete Files"
+msgstr ""
+
+#: sabnzbd/skintext.py:229 [Queue page, as in "4G *of* 10G"]
+msgid "of"
+msgstr ""
+
+#: sabnzbd/skintext.py:230 [Caption for missing articles in Queue]
+msgid "Missing articles"
+msgstr ""
+
+#: sabnzbd/skintext.py:231 [Remaining quota (displayed in Queue)]
+msgid "Quota left"
+msgstr ""
+
+#: sabnzbd/skintext.py:232 [Manual reset of quota]
+msgid "manual"
+msgstr ""
+
+#: sabnzbd/skintext.py:233
+msgid "Reset Quota now"
+msgstr ""
+
+#: sabnzbd/skintext.py:237 [Confirmation popup]
+msgid "Delete all completed items from History?"
+msgstr ""
+
+#: sabnzbd/skintext.py:238 [Button/link hiding History job details]
+msgid "Hide details"
+msgstr ""
+
+#: sabnzbd/skintext.py:239 [Button/link showing History job details]
+msgid "Show details"
+msgstr ""
+
+#: sabnzbd/skintext.py:240 [Button or link showing only failed History jobs. DON'T MAKE THIS VERY LONG!]
+msgid "Show Failed"
+msgstr ""
+
+#: sabnzbd/skintext.py:241 [Button or link showing all History jobs]
+msgid "Show All"
+msgstr ""
+
+#: sabnzbd/skintext.py:243 [History table header] # sabnzbd/skintext.py:495 [Size of the download quota] # sabnzbd/skintext.py:902
+msgid "Size"
+msgstr ""
+
+#: sabnzbd/skintext.py:245 [Button to delete all failed jobs in History]
+msgid "Purge Failed NZBs"
+msgstr ""
+
+#: sabnzbd/skintext.py:246 [Button to delete all failed jobs in History, including files]
+msgid "Purge Failed NZBs & Delete Files"
+msgstr ""
+
+#: sabnzbd/skintext.py:247 [Button to delete all completed jobs in History]
+msgid "Purge Completed NZBs"
+msgstr ""
+
+#: sabnzbd/skintext.py:248 [Button to add NZB to failed job in History]
+msgid "Optional Supplemental NZB"
+msgstr ""
+
+#: sabnzbd/skintext.py:249 [Path as displayed in History details] # sabnzbd/skintext.py:903
+msgid "Path"
+msgstr ""
+
+#: sabnzbd/skintext.py:250 [Retry all failed jobs in History]
+msgid "Retry all failed"
+msgstr ""
+
+#: sabnzbd/skintext.py:251 [Retry all button for Retry All Failed Jobs]
+msgid "Retry All"
+msgstr ""
+
+#: sabnzbd/skintext.py:252
+msgid "Virus/spam"
+msgstr ""
+
+#: sabnzbd/skintext.py:253 # sabnzbd/skintext.py:523
+msgid "Passworded"
+msgstr ""
+
+#: sabnzbd/skintext.py:254
+msgid "Out of retention"
+msgstr ""
+
+#: sabnzbd/skintext.py:255
+msgid "Other problem"
+msgstr ""
+
+#: sabnzbd/skintext.py:258 [Status page button]
+msgid "Force Disconnect"
+msgstr ""
+
+#: sabnzbd/skintext.py:259
+msgid "This will send a test email to your account."
+msgstr ""
+
+#: sabnzbd/skintext.py:260 [Status page button]
+msgid "Show Logging"
+msgstr ""
+
+#: sabnzbd/skintext.py:261 [Status page button]
+msgid "Test Email"
+msgstr ""
+
+#: sabnzbd/skintext.py:262 [Status page selection menu]
+msgid "Logging"
+msgstr ""
+
+#: sabnzbd/skintext.py:263 [Status page table header]
+msgid "Errors/Warning"
+msgstr ""
+
+#: sabnzbd/skintext.py:264 [Status page logging selection value]
+msgid "+ Info"
+msgstr ""
+
+#: sabnzbd/skintext.py:265 [Status page logging selection value]
+msgid "+ Debug"
+msgstr ""
+
+#: sabnzbd/skintext.py:266 [Status page tab header] # sabnzbd/skintext.py:543 [Server: amount of connections]
+msgid "Connections"
+msgstr ""
+
+#: sabnzbd/skintext.py:267 [Status page, title for email test result]
+msgid "Email Test Result"
+msgstr ""
+
+#: sabnzbd/skintext.py:268 [Status page, table header]
+msgid "Latest Warnings"
+msgstr ""
+
+#: sabnzbd/skintext.py:269 [Status page button]
+msgid "clear"
+msgstr ""
+
+#: sabnzbd/skintext.py:270 [Status page button] # sabnzbd/skintext.py:790
+msgid "Unblock"
+msgstr ""
+
+#: sabnzbd/skintext.py:271 [Status page, article identifier]
+msgid "Article identifier"
+msgstr ""
+
+#: sabnzbd/skintext.py:272 [Status page, par-set that article belongs to]
+msgid "File set"
+msgstr ""
+
+#: sabnzbd/skintext.py:273 [Status page, table column header, when error occured]
+msgid "When"
+msgstr ""
+
+#: sabnzbd/skintext.py:274 [Status page, table column header, type of message] # sabnzbd/skintext.py:582 [Config->RSS table column header]
+msgid "Type"
+msgstr ""
+
+#: sabnzbd/skintext.py:277 [Status page, indicator that server is enabled]
+msgid "Enabled"
+msgstr ""
+
+#: sabnzbd/skintext.py:280
+msgid "Dashboard"
+msgstr ""
+
+#: sabnzbd/skintext.py:281
+msgid "Connection failed!"
+msgstr ""
+
+#: sabnzbd/skintext.py:282
+msgid "Local IPv4 address"
+msgstr ""
+
+#: sabnzbd/skintext.py:283
+msgid "Public IPv4 address"
+msgstr ""
+
+#: sabnzbd/skintext.py:284
+msgid "IPv6 address"
+msgstr ""
+
+#: sabnzbd/skintext.py:285
+msgid "Nameserver / DNS Lookup"
+msgstr ""
+
+#: sabnzbd/skintext.py:286
+msgid "CPU Model"
+msgstr ""
+
+#: sabnzbd/skintext.py:287 [Do not translate Pystone]
+msgid "System Performance (Pystone)"
+msgstr ""
+
+#: sabnzbd/skintext.py:288
+msgid "Download folder speed"
+msgstr ""
+
+#: sabnzbd/skintext.py:289
+msgid "Complete folder speed"
+msgstr ""
+
+#: sabnzbd/skintext.py:290
+msgid "Writing speed"
+msgstr ""
+
+#: sabnzbd/skintext.py:291
+msgid "Could not write. Check that the directory is writable."
+msgstr ""
+
+#: sabnzbd/skintext.py:292
+msgid "Click on Repeat test button below to determine"
+msgstr ""
+
+#: sabnzbd/skintext.py:293
+msgid "Repeat test"
+msgstr ""
+
+#: sabnzbd/skintext.py:296
+msgid "Config File"
+msgstr ""
+
+#: sabnzbd/skintext.py:297 [Main config page, how much cache is in use]
+msgid "Used cache"
+msgstr ""
+
+#: sabnzbd/skintext.py:298
+msgid "This will restart SABnzbd.<br />Use it when you think the program has a stability problem.<br />Downloading will be paused before the restart and resume afterwards."
+msgstr ""
+
+#: sabnzbd/skintext.py:300
+msgid "There are orphaned jobs in the download folder.<br />You can choose to delete them (including files) or send them back to the queue."
+msgstr ""
+
+#: sabnzbd/skintext.py:302
+msgid "The \"Repair\" button will restart SABnzbd and do a complete<br />reconstruction of the queue content, preserving already downloaded files.<br />This will modify the queue order."
+msgstr ""
+
+#: sabnzbd/skintext.py:303 # sabnzbd/skintext.py:835
+msgid "Changes have not been saved, and will be lost."
+msgstr ""
+
+#: sabnzbd/skintext.py:305
+msgid "Version"
+msgstr ""
+
+#: sabnzbd/skintext.py:306
+msgid "Uptime"
+msgstr ""
+
+#: sabnzbd/skintext.py:307 [Indicates that server is Backup server in Status page]
+msgid "Backup"
+msgstr ""
+
+#: sabnzbd/skintext.py:310
+msgid "Changes will require a SABnzbd restart!"
+msgstr ""
+
+#: sabnzbd/skintext.py:311
+msgid "SABnzbd Web Server"
+msgstr ""
+
+#: sabnzbd/skintext.py:312
+msgid "SABnzbd Host"
+msgstr ""
+
+#: sabnzbd/skintext.py:313
+msgid "Host SABnzbd should listen on."
+msgstr ""
+
+#: sabnzbd/skintext.py:314
+msgid "SABnzbd Port"
+msgstr ""
+
+#: sabnzbd/skintext.py:315
+msgid "Port SABnzbd should listen on."
+msgstr ""
+
+#: sabnzbd/skintext.py:316 # sabnzbd/skintext.py:777
+msgid "Web Interface"
+msgstr ""
+
+#: sabnzbd/skintext.py:317
+msgid "Choose a skin."
+msgstr ""
+
+#: sabnzbd/skintext.py:318
+msgid "Secondary Web Interface"
+msgstr ""
+
+#: sabnzbd/skintext.py:319
+msgid "Activate an alternative skin."
+msgstr ""
+
+#: sabnzbd/skintext.py:320
+msgid "SABnzbd Username"
+msgstr ""
+
+#: sabnzbd/skintext.py:321
+msgid "Optional authentication username."
+msgstr ""
+
+#: sabnzbd/skintext.py:322
+msgid "SABnzbd Password"
+msgstr ""
+
+#: sabnzbd/skintext.py:323
+msgid "Optional authentication password."
+msgstr ""
+
+#: sabnzbd/skintext.py:324
+msgid "HTTPS Support"
+msgstr ""
+
+#: sabnzbd/skintext.py:325
+msgid "Enable HTTPS"
+msgstr ""
+
+#: sabnzbd/skintext.py:326
+msgid "not installed"
+msgstr ""
+
+#: sabnzbd/skintext.py:327
+msgid "Enable accessing the interface from a HTTPS address."
+msgstr ""
+
+#: sabnzbd/skintext.py:328
+msgid "HTTPS Port"
+msgstr ""
+
+#: sabnzbd/skintext.py:329
+msgid "If empty, the standard port will only listen to HTTPS."
+msgstr ""
+
+#: sabnzbd/skintext.py:330
+msgid "HTTPS Certificate"
+msgstr ""
+
+#: sabnzbd/skintext.py:331
+msgid "File name or path to HTTPS Certificate."
+msgstr ""
+
+#: sabnzbd/skintext.py:332
+msgid "HTTPS Key"
+msgstr ""
+
+#: sabnzbd/skintext.py:333
+msgid "File name or path to HTTPS Key."
+msgstr ""
+
+#: sabnzbd/skintext.py:334
+msgid "HTTPS Chain Certifcates"
+msgstr ""
+
+#: sabnzbd/skintext.py:335
+msgid "File name or path to HTTPS Chain."
+msgstr ""
+
+#: sabnzbd/skintext.py:336
+msgid "Tuning"
+msgstr ""
+
+#: sabnzbd/skintext.py:337
+msgid "RSS Checking Interval"
+msgstr ""
+
+#: sabnzbd/skintext.py:338
+msgid "Checking interval (in minutes, at least 15). Not active when you use the Scheduler!"
+msgstr ""
+
+#: sabnzbd/skintext.py:339
+msgid "Maximum line speed"
+msgstr ""
+
+#: sabnzbd/skintext.py:340
+msgid "Highest possible linespeed in Bytes/second, e.g. 2M."
+msgstr ""
+
+#: sabnzbd/skintext.py:341
+msgid "Percentage of line speed"
+msgstr ""
+
+#: sabnzbd/skintext.py:342
+msgid "Which percentage of the linespeed should SABnzbd use, e.g. 50"
+msgstr ""
+
+#: sabnzbd/skintext.py:343
+msgid "Article Cache Limit"
+msgstr ""
+
+#: sabnzbd/skintext.py:344
+msgid "Cache articles in memory to reduce disk access.<br /><i>In bytes, optionally follow with K,M,G. For example: \"64M\" or \"128M\"</i>"
+msgstr ""
+
+#: sabnzbd/skintext.py:345
+msgid "Cleanup List"
+msgstr ""
+
+#: sabnzbd/skintext.py:346
+msgid "List of file extensions that should be deleted after download.<br />For example: <b>nfo</b> or <b>nfo, sfv</b>"
+msgstr ""
+
+#: sabnzbd/skintext.py:347
+msgid "Save Changes"
+msgstr ""
+
+#: sabnzbd/skintext.py:348
+msgid "Language"
+msgstr ""
+
+#: sabnzbd/skintext.py:349
+msgid "Select a web interface language."
+msgstr ""
+
+#: sabnzbd/skintext.py:350
+msgid "API Key"
+msgstr ""
+
+#: sabnzbd/skintext.py:351
+msgid "This key will give 3rd party programs full access to SABnzbd."
+msgstr ""
+
+#: sabnzbd/skintext.py:352
+msgid "NZB Key"
+msgstr ""
+
+#: sabnzbd/skintext.py:353
+msgid "This key will allow 3rd party programs to add NZBs to SABnzbd."
+msgstr ""
+
+#: sabnzbd/skintext.py:354
+msgid "Generate New Key"
+msgstr ""
+
+#: sabnzbd/skintext.py:355
+msgid "Disable API-key"
+msgstr ""
+
+#: sabnzbd/skintext.py:356
+msgid "Do not require the API key."
+msgstr ""
+
+#: sabnzbd/skintext.py:357 [Explanation for QR code of APIKEY]
+msgid "API Key QR Code"
+msgstr ""
+
+#: sabnzbd/skintext.py:358
+msgid "List of local network ranges"
+msgstr ""
+
+#: sabnzbd/skintext.py:359
+msgid "All local network addresses start with these prefixes (often \"192.168.1.\")"
+msgstr ""
+
+#: sabnzbd/skintext.py:360
+msgid "External internet access"
+msgstr ""
+
+#: sabnzbd/skintext.py:361
+msgid "You can set access rights for systems outside your local network"
+msgstr ""
+
+#: sabnzbd/skintext.py:362
+msgid "No access"
+msgstr ""
+
+#: sabnzbd/skintext.py:363
+msgid "Add NZB files "
+msgstr ""
+
+#: sabnzbd/skintext.py:364
+msgid "API (no Config)"
+msgstr ""
+
+#: sabnzbd/skintext.py:365
+msgid "Full API"
+msgstr ""
+
+#: sabnzbd/skintext.py:366
+msgid "Full Web interface"
+msgstr ""
+
+#: sabnzbd/skintext.py:367
+msgid "Only external access requires login"
+msgstr ""
+
+#: sabnzbd/skintext.py:370
+msgid "<em>NOTE:</em> Folders will be created automatically when Saving. You may use absolute paths to save outside of the default folders."
+msgstr ""
+
+#: sabnzbd/skintext.py:371
+msgid "User Folders"
+msgstr ""
+
+#: sabnzbd/skintext.py:372 # sabnzbd/skintext.py:797
+msgid "Browse"
+msgstr ""
+
+#: sabnzbd/skintext.py:373
+msgid "In"
+msgstr ""
+
+#: sabnzbd/skintext.py:374
+msgid "Temporary Download Folder"
+msgstr ""
+
+#: sabnzbd/skintext.py:375
+msgid "Location to store unprocessed downloads.<br /><i>Can only be changed when queue is empty.</i>"
+msgstr ""
+
+#: sabnzbd/skintext.py:376
+msgid "Minimum Free Space for Temporary Download Folder"
+msgstr ""
+
+#: sabnzbd/skintext.py:377
+msgid "Auto-pause when free space is beneath this value.<br /><i>In bytes, optionally follow with K,M,G,T. For example: \"800M\" or \"8G\"</i>"
+msgstr ""
+
+#: sabnzbd/skintext.py:378
+msgid "Completed Download Folder"
+msgstr ""
+
+#: sabnzbd/skintext.py:379
+msgid "Location to store finished, fully processed downloads.<br /><i>Can be overruled by user-defined categories.</i>"
+msgstr ""
+
+#: sabnzbd/skintext.py:380
+msgid "Permissions for completed downloads"
+msgstr ""
+
+#: sabnzbd/skintext.py:381
+msgid "Set permissions pattern for completed files/folders.<br /><i>In octal notation. For example: \"755\" or \"777\"</i>"
+msgstr ""
+
+#: sabnzbd/skintext.py:382
+msgid "Watched Folder"
+msgstr ""
+
+#: sabnzbd/skintext.py:383
+msgid "Folder to monitor for .nzb files.<br /><i>Also scans .zip .rar and .tar.gz archives for .nzb files.</i>"
+msgstr ""
+
+#: sabnzbd/skintext.py:384
+msgid "Watched Folder Scan Speed"
+msgstr ""
+
+#: sabnzbd/skintext.py:385
+msgid "Number of seconds between scans for .nzb files."
+msgstr ""
+
+#: sabnzbd/skintext.py:386
+msgid "Post-Processing Scripts Folder"
+msgstr ""
+
+#: sabnzbd/skintext.py:387
+msgid "Folder containing user scripts for post-processing."
+msgstr ""
+
+#: sabnzbd/skintext.py:388
+msgid "Email Templates Folder"
+msgstr ""
+
+#: sabnzbd/skintext.py:389
+msgid "Folder containing user-defined email templates."
+msgstr ""
+
+#: sabnzbd/skintext.py:390
+msgid "Password file"
+msgstr ""
+
+#: sabnzbd/skintext.py:391
+msgid "File containing all passwords to be tried on encrypted RAR files."
+msgstr ""
+
+#: sabnzbd/skintext.py:392
+msgid "System Folders"
+msgstr ""
+
+#: sabnzbd/skintext.py:393
+msgid "Administrative Folder"
+msgstr ""
+
+#: sabnzbd/skintext.py:394
+msgid "Location for queue admin and history database.<br /><i>Can only be changed when queue is empty.</i>"
+msgstr ""
+
+#: sabnzbd/skintext.py:395
+msgid "<i>Data will <b>not</b> be moved. Requires SABnzbd restart!</i>"
+msgstr ""
+
+#: sabnzbd/skintext.py:396
+msgid "Log Folder"
+msgstr ""
+
+#: sabnzbd/skintext.py:397
+msgid "Location of log files for SABnzbd.<br /><i>Requires SABnzbd restart!</i>"
+msgstr ""
+
+#: sabnzbd/skintext.py:398
+msgid ".nzb Backup Folder"
+msgstr ""
+
+#: sabnzbd/skintext.py:399
+msgid "Location where .nzb files will be stored."
+msgstr ""
+
+#: sabnzbd/skintext.py:400
+msgid "Default Base Folder"
+msgstr ""
+
+#: sabnzbd/skintext.py:403
+msgid "Enable Quick Check"
+msgstr ""
+
+#: sabnzbd/skintext.py:404
+msgid "Skip par2 checking when files are 100% valid."
+msgstr ""
+
+#: sabnzbd/skintext.py:405
+msgid "Download all par2 files"
+msgstr ""
+
+#: sabnzbd/skintext.py:406
+msgid "This prevents multiple repair runs. QuickCheck on: download all par2 files when needed. QuickCheck off: always download all par2 files."
+msgstr ""
+
+#: sabnzbd/skintext.py:407
+msgid "Enable Unrar"
+msgstr ""
+
+#: sabnzbd/skintext.py:408
+msgid "Enable built-in unrar functionality."
+msgstr ""
+
+#: sabnzbd/skintext.py:409
+msgid "Enable Unzip"
+msgstr ""
+
+#: sabnzbd/skintext.py:410
+msgid "Enable built-in unzip functionality."
+msgstr ""
+
+#: sabnzbd/skintext.py:411
+msgid "Enable 7zip"
+msgstr ""
+
+#: sabnzbd/skintext.py:412
+msgid "Enable built-in 7zip functionality."
+msgstr ""
+
+#: sabnzbd/skintext.py:413
+msgid "Enable recursive unpacking"
+msgstr ""
+
+#: sabnzbd/skintext.py:414
+msgid "Unpack archives (rar, zip, 7z) within archives."
+msgstr ""
+
+#: sabnzbd/skintext.py:415
+msgid "Ignore any folders inside archives"
+msgstr ""
+
+#: sabnzbd/skintext.py:416
+msgid "All files will go into a single folder."
+msgstr ""
+
+#: sabnzbd/skintext.py:417
+msgid "Enable Filejoin"
+msgstr ""
+
+#: sabnzbd/skintext.py:418
+msgid "Join files ending in .001, .002 etc. into one file."
+msgstr ""
+
+#: sabnzbd/skintext.py:419
+msgid "Enable TS Joining"
+msgstr ""
+
+#: sabnzbd/skintext.py:420
+msgid "Join files ending in .001.ts, .002.ts etc. into one file."
+msgstr ""
+
+#: sabnzbd/skintext.py:421
+msgid "When unpacking, overwrite existing files"
+msgstr ""
+
+#: sabnzbd/skintext.py:422
+msgid "This will overwrite existing files instead of creating an alternative name."
+msgstr ""
+
+#: sabnzbd/skintext.py:423
+msgid "Only Get Articles for Top of Queue"
+msgstr ""
+
+#: sabnzbd/skintext.py:424
+msgid "Enable for less memory usage. Disable to prevent slow jobs from blocking the queue."
+msgstr ""
+
+#: sabnzbd/skintext.py:425
+msgid "Post-Process Only Verified Jobs"
+msgstr ""
+
+#: sabnzbd/skintext.py:426
+msgid "Only perform post-processing on jobs that passed all PAR2 checks."
+msgstr ""
+
+#: sabnzbd/skintext.py:427
+msgid "Action when encrypted RAR is downloaded"
+msgstr ""
+
+#: sabnzbd/skintext.py:428
+msgid "In case of \"Pause\", you'll need to set a password and resume the job."
+msgstr ""
+
+#: sabnzbd/skintext.py:429
+msgid "Detect Duplicate Downloads"
+msgstr ""
+
+#: sabnzbd/skintext.py:430
+msgid "Detect identical NZB files (based on NZB content)"
+msgstr ""
+
+#: sabnzbd/skintext.py:431
+msgid "Detect duplicate episodes in series"
+msgstr ""
+
+#: sabnzbd/skintext.py:432
+msgid "Detect identical episodes in series (based on \"name/season/episode\")"
+msgstr ""
+
+#: sabnzbd/skintext.py:434 [Three way switch for duplicates]
+msgid "Discard"
+msgstr ""
+
+#: sabnzbd/skintext.py:436 [Three way switch for encrypted posts]
+msgid "Abort"
+msgstr ""
+
+#: sabnzbd/skintext.py:437
+msgid "Action when unwanted extension detected"
+msgstr ""
+
+#: sabnzbd/skintext.py:438
+msgid "Action when an unwanted extension is detected in RAR files"
+msgstr ""
+
+#: sabnzbd/skintext.py:439
+msgid "Unwanted extensions"
+msgstr ""
+
+#: sabnzbd/skintext.py:440
+msgid "List all unwanted extensions. For example: <b>exe</b> or <b>exe, com</b>"
+msgstr ""
+
+#: sabnzbd/skintext.py:441
+msgid "Enable SFV-based checks"
+msgstr ""
+
+#: sabnzbd/skintext.py:442
+msgid "Do an extra verification based on SFV files."
+msgstr ""
+
+#: sabnzbd/skintext.py:443
+msgid "Check result of unpacking"
+msgstr ""
+
+#: sabnzbd/skintext.py:444
+msgid "Check result of unpacking (needs to be off for some file systems)."
+msgstr ""
+
+#: sabnzbd/skintext.py:445
+msgid "User script can flag job as failed"
+msgstr ""
+
+#: sabnzbd/skintext.py:446
+msgid "When the user script returns a non-zero exit code, the job will be flagged as failed."
+msgstr ""
+
+#: sabnzbd/skintext.py:447
+msgid "On failure, try alternative NZB"
+msgstr ""
+
+#: sabnzbd/skintext.py:448
+msgid "Some servers provide an alternative NZB when a download fails."
+msgstr ""
+
+#: sabnzbd/skintext.py:449
+msgid "Use tags from indexer"
+msgstr ""
+
+#: sabnzbd/skintext.py:450
+msgid "Use tags from indexer for title, season, episode, etc. Otherwise all naming is derived from the NZB name."
+msgstr ""
+
+#: sabnzbd/skintext.py:451
+msgid "Enable folder rename"
+msgstr ""
+
+#: sabnzbd/skintext.py:452
+msgid "Use temporary names during post processing. Disable when your system doesn't handle that properly."
+msgstr ""
+
+#: sabnzbd/skintext.py:453
+msgid "Pre-queue user script"
+msgstr ""
+
+#: sabnzbd/skintext.py:454
+msgid "Used before an NZB enters the queue."
+msgstr ""
+
+#: sabnzbd/skintext.py:455
+msgid "Enable MultiCore Par2"
+msgstr ""
+
+#: sabnzbd/skintext.py:456 # sabnzbd/skintext.py:458 # sabnzbd/skintext.py:460
+#: sabnzbd/skintext.py:462
+msgid "Read the Wiki Help on this!"
+msgstr ""
+
+#: sabnzbd/skintext.py:457
+msgid "Extra PAR2 Parameters"
+msgstr ""
+
+#: sabnzbd/skintext.py:459
+msgid "Nice Parameters"
+msgstr ""
+
+#: sabnzbd/skintext.py:461
+msgid "IONice Parameters"
+msgstr ""
+
+#: sabnzbd/skintext.py:463
+msgid "Disconnect on Empty Queue"
+msgstr ""
+
+#: sabnzbd/skintext.py:464
+msgid "Disconnect from Usenet server(s) when queue is empty or paused."
+msgstr ""
+
+#: sabnzbd/skintext.py:465
+msgid "Sort by Age"
+msgstr ""
+
+#: sabnzbd/skintext.py:466
+msgid "Automatically sort items by (average) age."
+msgstr ""
+
+#: sabnzbd/skintext.py:467
+msgid "Check for New Release"
+msgstr ""
+
+#: sabnzbd/skintext.py:468
+msgid "Weekly check for new SABnzbd release."
+msgstr ""
+
+#: sabnzbd/skintext.py:469 [Pick list for weekly test for new releases]
+msgid "Also test releases"
+msgstr ""
+
+#: sabnzbd/skintext.py:470
+msgid "Replace Spaces in Foldername"
+msgstr ""
+
+#: sabnzbd/skintext.py:471
+msgid "Replace spaces with underscores in folder names."
+msgstr ""
+
+#: sabnzbd/skintext.py:472
+msgid "Replace dots in Foldername"
+msgstr ""
+
+#: sabnzbd/skintext.py:473
+msgid "Replace dots with spaces in folder names."
+msgstr ""
+
+#: sabnzbd/skintext.py:474
+msgid "Replace Illegal Characters in Folder Names"
+msgstr ""
+
+#: sabnzbd/skintext.py:475
+msgid "Replace illegal characters in folder names by equivalents (otherwise remove)."
+msgstr ""
+
+#: sabnzbd/skintext.py:476
+msgid "Make Windows compatible"
+msgstr ""
+
+#: sabnzbd/skintext.py:477
+msgid "For servers: make sure names are compatible with Windows."
+msgstr ""
+
+#: sabnzbd/skintext.py:478
+msgid "Launch Browser on Startup"
+msgstr ""
+
+#: sabnzbd/skintext.py:479
+msgid "Launch the default web browser when starting SABnzbd."
+msgstr ""
+
+#: sabnzbd/skintext.py:480
+msgid "Pause Downloading During Post-Processing"
+msgstr ""
+
+#: sabnzbd/skintext.py:481
+msgid "Pauses downloading at the start of post processing and resumes when finished."
+msgstr ""
+
+#: sabnzbd/skintext.py:482
+msgid "Ignore Samples"
+msgstr ""
+
+#: sabnzbd/skintext.py:483
+msgid "Filter out sample files (e.g. video samples)."
+msgstr ""
+
+#: sabnzbd/skintext.py:485
+msgid "Delete after download"
+msgstr ""
+
+#: sabnzbd/skintext.py:486
+msgid "Use 12 hour clock (AM/PM)"
+msgstr ""
+
+#: sabnzbd/skintext.py:487
+msgid "Show times in AM/PM notation (does not affect scheduler)."
+msgstr ""
+
+#: sabnzbd/skintext.py:489
+msgid "Server"
+msgstr ""
+
+#: sabnzbd/skintext.py:491
+msgid "Post processing"
+msgstr ""
+
+#: sabnzbd/skintext.py:492
+msgid "Naming"
+msgstr ""
+
+#: sabnzbd/skintext.py:493
+msgid "Quota"
+msgstr ""
+
+#: sabnzbd/skintext.py:494
+msgid "Indexing"
+msgstr ""
+
+#: sabnzbd/skintext.py:496
+msgid "How much can be downloaded this month (K/M/G)"
+msgstr ""
+
+#: sabnzbd/skintext.py:497 [Reset day of the download quota]
+msgid "Reset day"
+msgstr ""
+
+#: sabnzbd/skintext.py:498
+msgid "On which day of the month or week (1=Monday) does your ISP reset the quota? (Optionally with hh:mm)"
+msgstr ""
+
+#: sabnzbd/skintext.py:499 [Auto-resume download on the reset day]
+msgid "Auto resume"
+msgstr ""
+
+#: sabnzbd/skintext.py:500
+msgid "Should downloading resume after the quota is reset?"
+msgstr ""
+
+#: sabnzbd/skintext.py:501 [Does the quota get reset every day, week or month?]
+msgid "Quota period"
+msgstr ""
+
+#: sabnzbd/skintext.py:502
+msgid "Does the quota get reset each day, week or month?"
+msgstr ""
+
+#: sabnzbd/skintext.py:503
+msgid "Check before download"
+msgstr ""
+
+#: sabnzbd/skintext.py:504
+msgid "Try to predict successful completion before actual download (slower!)"
+msgstr ""
+
+#: sabnzbd/skintext.py:505
+msgid "Maximum retries"
+msgstr ""
+
+#: sabnzbd/skintext.py:506
+msgid "Maximum number of retries per server"
+msgstr ""
+
+#: sabnzbd/skintext.py:507
+msgid "Only for optional servers"
+msgstr ""
+
+#: sabnzbd/skintext.py:508
+msgid "Apply maximum retries only to optional servers"
+msgstr ""
+
+#: sabnzbd/skintext.py:509
+msgid "Abort jobs that cannot be completed"
+msgstr ""
+
+#: sabnzbd/skintext.py:510
+msgid "When during download it becomes clear that too much data is missing, abort the job"
+msgstr ""
+
+#: sabnzbd/skintext.py:511
+msgid "Enable OZnzb Integration"
+msgstr ""
+
+#: sabnzbd/skintext.py:512
+msgid "Enhanced functionality including ratings and extra status information is available when connected to OZnzb indexer."
+msgstr ""
+
+#: sabnzbd/skintext.py:513
+msgid "Site API Key"
+msgstr ""
+
+#: sabnzbd/skintext.py:514
+msgid "This key provides identity to indexer. Refer to https://www.oznzb.com/profile."
+msgstr ""
+
+#: sabnzbd/skintext.py:515
+msgid "Automatic Feedback"
+msgstr ""
+
+#: sabnzbd/skintext.py:516
+msgid "Send automatically calculated validation results for downloads to indexer."
+msgstr ""
+
+#: sabnzbd/skintext.py:517
+msgid "Enable Filtering"
+msgstr ""
+
+#: sabnzbd/skintext.py:518
+msgid "Action downloads according to filtering rules."
+msgstr ""
+
+#: sabnzbd/skintext.py:519
+msgid "Abort If"
+msgstr ""
+
+#: sabnzbd/skintext.py:520
+msgid "Else Pause If"
+msgstr ""
+
+#: sabnzbd/skintext.py:521
+msgid "Video rating"
+msgstr ""
+
+#: sabnzbd/skintext.py:522
+msgid "Audio rating"
+msgstr ""
+
+#: sabnzbd/skintext.py:524
+msgid "Spam"
+msgstr ""
+
+#: sabnzbd/skintext.py:525
+msgid "Confirmed"
+msgstr ""
+
+#: sabnzbd/skintext.py:526
+msgid "More thumbs down than up"
+msgstr ""
+
+#: sabnzbd/skintext.py:527
+msgid "Title keywords"
+msgstr ""
+
+#: sabnzbd/skintext.py:528
+msgid "Comma separated list"
+msgstr ""
+
+#: sabnzbd/skintext.py:529
+msgid "Server load-balancing"
+msgstr ""
+
+#: sabnzbd/skintext.py:530
+msgid "Prevent load-balancing"
+msgstr ""
+
+#: sabnzbd/skintext.py:531
+msgid "Allow load-balancing"
+msgstr ""
+
+#: sabnzbd/skintext.py:532
+msgid "Allow load-balancing with optimization for IPv6"
+msgstr ""
+
+#: sabnzbd/skintext.py:533
+msgid "Useful if a newsserver has more than one IPv4/IPv6 address"
+msgstr ""
+
+#: sabnzbd/skintext.py:536 [Caption] # sabnzbd/skintext.py:552 [Button: Add server]
+msgid "Add Server"
+msgstr ""
+
+#: sabnzbd/skintext.py:537 [User defined name for server]
+msgid "Server description"
+msgstr ""
+
+#: sabnzbd/skintext.py:539 [Server port]
+msgid "Port"
+msgstr ""
+
+#: sabnzbd/skintext.py:540 [Server username]
+msgid "Username"
+msgstr ""
+
+#: sabnzbd/skintext.py:541 [Server password]
+msgid "Password"
+msgstr ""
+
+#: sabnzbd/skintext.py:542 [Server timeout]
+msgid "Timeout"
+msgstr ""
+
+#: sabnzbd/skintext.py:544 [Server's retention time in days]
+msgid "Retention time"
+msgstr ""
+
+#: sabnzbd/skintext.py:545 [Server SSL tickbox]
+msgid "SSL"
+msgstr ""
+
+#: sabnzbd/skintext.py:547 [Explain server priority]
+msgid "0 is highest priority, 100 is the lowest priority"
+msgstr ""
+
+#: sabnzbd/skintext.py:548 [Server optional tickbox]
+msgid "Optional"
+msgstr ""
+
+#: sabnzbd/skintext.py:549 [Enable server tickbox]
+msgid "Enable"
+msgstr ""
+
+#: sabnzbd/skintext.py:550
+msgid "SSL type"
+msgstr ""
+
+#: sabnzbd/skintext.py:551
+msgid "Use the top value, unless your Usenet provider requires otherwise!"
+msgstr ""
+
+#: sabnzbd/skintext.py:553 [Button: Remove server]
+msgid "Remove Server"
+msgstr ""
+
+#: sabnzbd/skintext.py:554 [Button: Test server] # sabnzbd/skintext.py:948 [Wizard step]
+msgid "Test Server"
+msgstr ""
+
+#: sabnzbd/skintext.py:555 [Button: Clear server's byte counters]
+msgid "Clear Counters"
+msgstr ""
+
+#: sabnzbd/skintext.py:556
+msgid "Testing server details..."
+msgstr ""
+
+#: sabnzbd/skintext.py:557
+msgid "Bandwidth"
+msgstr ""
+
+#: sabnzbd/skintext.py:558
+msgid "Send Group"
+msgstr ""
+
+#: sabnzbd/skintext.py:559
+msgid "Send group command before requesting articles."
+msgstr ""
+
+#: sabnzbd/skintext.py:561
+msgid "Only use this server for these categories."
+msgstr ""
+
+#: sabnzbd/skintext.py:562
+msgid "Personal notes"
+msgstr ""
+
+#: sabnzbd/skintext.py:565 [Config->Scheduling] # sabnzbd/skintext.py:569 [Config->Scheduling]
+msgid "Add Schedule"
+msgstr ""
+
+#: sabnzbd/skintext.py:570 [Config->Scheduling]
+msgid "Current Schedules"
+msgstr ""
+
+#: sabnzbd/skintext.py:577
+msgid "The checkbox next to the feed name should be ticked for the feed to be enabled and be automatically checked for new items.<br />When a feed is added, it will only pick up new items and not anything already in the RSS feed unless you press \"Force Download\"."
+msgstr ""
+
+#: sabnzbd/skintext.py:579 [Config->RSS button]
+msgid "Read Feed"
+msgstr ""
+
+#: sabnzbd/skintext.py:580 [Config->RSS button]
+msgid "Force Download"
+msgstr ""
+
+#: sabnzbd/skintext.py:583 [Config->RSS table column header]
+msgid "Filter"
+msgstr ""
+
+#: sabnzbd/skintext.py:584 [Config->RSS table column header]
+msgid "Skip"
+msgstr ""
+
+#: sabnzbd/skintext.py:585 [Config->RSS filter-type selection menu]
+msgid "Accept"
+msgstr ""
+
+#: sabnzbd/skintext.py:586 [Config->RSS filter-type selection menu]
+msgid "Reject"
+msgstr ""
+
+#: sabnzbd/skintext.py:587 [Config->RSS filter-type selection menu]
+msgid "Requires"
+msgstr ""
+
+#: sabnzbd/skintext.py:588 [Config->RSS filter-type selection menu]
+msgid "RequiresCat"
+msgstr ""
+
+#: sabnzbd/skintext.py:589 [Config->RSS filter-type selection menu]
+msgid "At least"
+msgstr ""
+
+#: sabnzbd/skintext.py:590 [Config->RSS filter-type selection menu]
+msgid "At most"
+msgstr ""
+
+#: sabnzbd/skintext.py:591 [Config->RSS filter-type selection menu "From Season/Episode"]
+msgid "From SxxEyy"
+msgstr ""
+
+#: sabnzbd/skintext.py:592 [Config->RSS section header]
+msgid "Matched"
+msgstr ""
+
+#: sabnzbd/skintext.py:593 [Config->RSS section header]
+msgid "Not Matched"
+msgstr ""
+
+#: sabnzbd/skintext.py:594 [Config->RSS section header]
+msgid "Downloaded"
+msgstr ""
+
+#: sabnzbd/skintext.py:596 [Config->RSS button]
+msgid "Read All Feeds Now"
+msgstr ""
+
+#: sabnzbd/skintext.py:599
+msgid "Email Notification On Job Completion"
+msgstr ""
+
+#: sabnzbd/skintext.py:600 [When to send email]
+msgid "Never"
+msgstr ""
+
+#: sabnzbd/skintext.py:601 [When to send email]
+msgid "Always"
+msgstr ""
+
+#: sabnzbd/skintext.py:602 [When to send email]
+msgid "Error-only"
+msgstr ""
+
+#: sabnzbd/skintext.py:603
+msgid "Disk Full Notifications"
+msgstr ""
+
+#: sabnzbd/skintext.py:604
+msgid "Send email when disk is full and SABnzbd is paused."
+msgstr ""
+
+#: sabnzbd/skintext.py:605
+msgid "Send RSS notifications"
+msgstr ""
+
+#: sabnzbd/skintext.py:606
+msgid "Send email when an RSS feed adds jobs to the queue."
+msgstr ""
+
+#: sabnzbd/skintext.py:607
+msgid "SMTP Server"
+msgstr ""
+
+#: sabnzbd/skintext.py:608
+msgid "Set your ISP's server for outgoing email."
+msgstr ""
+
+#: sabnzbd/skintext.py:609
+msgid "Email Recipient"
+msgstr ""
+
+#: sabnzbd/skintext.py:610
+msgid "Email address to send the email to."
+msgstr ""
+
+#: sabnzbd/skintext.py:611
+msgid "Email Sender"
+msgstr ""
+
+#: sabnzbd/skintext.py:612
+msgid "Who should we say sent the email?"
+msgstr ""
+
+#: sabnzbd/skintext.py:613
+msgid "OPTIONAL Account Username"
+msgstr ""
+
+#: sabnzbd/skintext.py:614
+msgid "For authenticated email, account name."
+msgstr ""
+
+#: sabnzbd/skintext.py:615
+msgid "OPTIONAL Account Password"
+msgstr ""
+
+#: sabnzbd/skintext.py:616
+msgid "For authenticated email, password."
+msgstr ""
+
+#: sabnzbd/skintext.py:617 [Header Growl section]
+msgid "Growl"
+msgstr ""
+
+#: sabnzbd/skintext.py:618 [Don't translate "Growl"]
+msgid "Enable Growl"
+msgstr ""
+
+#: sabnzbd/skintext.py:619 [Don't translate "Growl"]
+msgid "Send notifications to Growl"
+msgstr ""
+
+#: sabnzbd/skintext.py:620 [Address of Growl server]
+msgid "Server address"
+msgstr ""
+
+#: sabnzbd/skintext.py:621 [Don't translate "Growl"]
+msgid "Only use for remote Growl server (host:port)"
+msgstr ""
+
+#: sabnzbd/skintext.py:622 [Growl server password]
+msgid "Server password"
+msgstr ""
+
+#: sabnzbd/skintext.py:623 [Don't translate "Growl"]
+msgid "Optional password for Growl server"
+msgstr ""
+
+#: sabnzbd/skintext.py:624 [Don't translate "NotifyOSD"]
+msgid "Enable NotifyOSD"
+msgstr ""
+
+#: sabnzbd/skintext.py:625 [Don't translate "NotifyOSD"]
+msgid "Send notifications to NotifyOSD"
+msgstr ""
+
+#: sabnzbd/skintext.py:626 # sabnzbd/skintext.py:630 [Header for OSX Notfication Center section]
+msgid "Notification Center"
+msgstr ""
+
+#: sabnzbd/skintext.py:627
+msgid "Send notifications to Notification Center"
+msgstr ""
+
+#: sabnzbd/skintext.py:628
+msgid "Enable Windows Notifications"
+msgstr ""
+
+#: sabnzbd/skintext.py:631
+msgid "Windows Notifications"
+msgstr ""
+
+#: sabnzbd/skintext.py:632 [Header for Ubuntu's NotifyOSD notifications section]
+msgid "NotifyOSD"
+msgstr ""
+
+#: sabnzbd/skintext.py:633 [Header for Prowl notification section]
+msgid "Prowl"
+msgstr ""
+
+#: sabnzbd/skintext.py:634 [Prowl settings]
+msgid "Enable Prowl notifications"
+msgstr ""
+
+#: sabnzbd/skintext.py:635 [Prowl settings]
+msgid "Requires a Prowl account"
+msgstr ""
+
+#: sabnzbd/skintext.py:636 [Prowl settings]
+msgid "API key for Prowl"
+msgstr ""
+
+#: sabnzbd/skintext.py:637 [Prowl settings]
+msgid "Personal API key for Prowl (required)"
+msgstr ""
+
+#: sabnzbd/skintext.py:638 [Header for Pushover notification section]
+msgid "Pushover"
+msgstr ""
+
+#: sabnzbd/skintext.py:639 [Pushover settings]
+msgid "Enable Pushover notifications"
+msgstr ""
+
+#: sabnzbd/skintext.py:640 [Pushoversettings]
+msgid "Requires a Pushover account"
+msgstr ""
+
+#: sabnzbd/skintext.py:641 [Pushover settings]
+msgid "Application Token"
+msgstr ""
+
+#: sabnzbd/skintext.py:642 [Pushover settings]
+msgid "Application token (required)"
+msgstr ""
+
+#: sabnzbd/skintext.py:643 [Pushover settings]
+msgid "User Key"
+msgstr ""
+
+#: sabnzbd/skintext.py:644 [Pushover settings]
+msgid "User Key (required)"
+msgstr ""
+
+#: sabnzbd/skintext.py:645 [Pushover settings]
+msgid "Device(s)"
+msgstr ""
+
+#: sabnzbd/skintext.py:646 [Pushover settings]
+msgid "Device(s) to which message should be sent"
+msgstr ""
+
+#: sabnzbd/skintext.py:647 [Header for Pushbullet notification section]
+msgid "Pushbullet"
+msgstr ""
+
+#: sabnzbd/skintext.py:648 [Pushbullet settings]
+msgid "Enable Pushbullet notifications"
+msgstr ""
+
+#: sabnzbd/skintext.py:649 [Pushbulletsettings]
+msgid "Requires a Pushbullet account"
+msgstr ""
+
+#: sabnzbd/skintext.py:650 [Pushbullet settings]
+msgid "Personal API key"
+msgstr ""
+
+#: sabnzbd/skintext.py:651 [Pushbullet settings]
+msgid "Your personal Pushbullet API key (required)"
+msgstr ""
+
+#: sabnzbd/skintext.py:652 [Pushbullet settings]
+msgid "Device"
+msgstr ""
+
+#: sabnzbd/skintext.py:653 [Pushbullet settings]
+msgid "Device to which message should be sent"
+msgstr ""
+
+#: sabnzbd/skintext.py:656
+msgid "Use the \"Groups / Indexer tags\" column to map groups and tags to your categories.<br/>Wildcards are supported. Use commas to separate terms."
+msgstr ""
+
+#: sabnzbd/skintext.py:657
+msgid "Ending the path with an asterisk * will prevent creation of job folders."
+msgstr ""
+
+#: sabnzbd/skintext.py:658
+msgid "Relative folders are based on"
+msgstr ""
+
+#: sabnzbd/skintext.py:659
+msgid "Folder/Path"
+msgstr ""
+
+#: sabnzbd/skintext.py:660
+msgid "Groups / Indexer tags"
+msgstr ""
+
+#: sabnzbd/skintext.py:661 [Small delete button]
+msgid "X"
+msgstr ""
+
+#: sabnzbd/skintext.py:664
+msgid "Series Sorting"
+msgstr ""
+
+#: sabnzbd/skintext.py:665
+msgid "Enable TV Sorting"
+msgstr ""
+
+#: sabnzbd/skintext.py:666
+msgid "Pattern Key"
+msgstr ""
+
+#: sabnzbd/skintext.py:667
+msgid "Clear"
+msgstr ""
+
+#: sabnzbd/skintext.py:668
+msgid "Presets"
+msgstr ""
+
+#: sabnzbd/skintext.py:669
+msgid "Example"
+msgstr ""
+
+#: sabnzbd/skintext.py:670
+msgid "Generic Sorting"
+msgstr ""
+
+#: sabnzbd/skintext.py:671
+msgid "Enable Movie Sorting"
+msgstr ""
+
+#: sabnzbd/skintext.py:672
+msgid "Keep loose downloads in extra folders"
+msgstr ""
+
+#: sabnzbd/skintext.py:673
+msgid "Affected Categories"
+msgstr ""
+
+#: sabnzbd/skintext.py:674
+msgid "Meaning"
+msgstr ""
+
+#: sabnzbd/skintext.py:675
+msgid "Pattern"
+msgstr ""
+
+#: sabnzbd/skintext.py:676
+msgid "Result"
+msgstr ""
+
+#: sabnzbd/skintext.py:677
+msgid "1x05 Season Folder"
+msgstr ""
+
+#: sabnzbd/skintext.py:678
+msgid "S01E05 Season Folder"
+msgstr ""
+
+#: sabnzbd/skintext.py:679
+msgid "1x05 Episode Folder"
+msgstr ""
+
+#: sabnzbd/skintext.py:680
+msgid "S01E05 Episode Folder"
+msgstr ""
+
+#: sabnzbd/skintext.py:681
+msgid "Title"
+msgstr ""
+
+#: sabnzbd/skintext.py:682
+msgid "Movie Name"
+msgstr ""
+
+#: sabnzbd/skintext.py:683
+msgid "Movie.Name"
+msgstr ""
+
+#: sabnzbd/skintext.py:684
+msgid "Movie_Name"
+msgstr ""
+
+#: sabnzbd/skintext.py:685 # sabnzbd/skintext.py:686
+msgid "Show Name"
+msgstr ""
+
+#: sabnzbd/skintext.py:687
+msgid "Show.Name"
+msgstr ""
+
+#: sabnzbd/skintext.py:688
+msgid "Show_Name"
+msgstr ""
+
+#: sabnzbd/skintext.py:689
+msgid "Season Number"
+msgstr ""
+
+#: sabnzbd/skintext.py:690
+msgid "Episode Number"
+msgstr ""
+
+#: sabnzbd/skintext.py:691 # sabnzbd/skintext.py:692
+msgid "Episode Name"
+msgstr ""
+
+#: sabnzbd/skintext.py:693
+msgid "Episode.Name"
+msgstr ""
+
+#: sabnzbd/skintext.py:694
+msgid "Episode_Name"
+msgstr ""
+
+#: sabnzbd/skintext.py:695
+msgid "File Extension"
+msgstr ""
+
+#: sabnzbd/skintext.py:696
+msgid "Extension"
+msgstr ""
+
+#: sabnzbd/skintext.py:697
+msgid "Part Number"
+msgstr ""
+
+#: sabnzbd/skintext.py:698
+msgid "Decade"
+msgstr ""
+
+#: sabnzbd/skintext.py:699
+msgid "Original Filename"
+msgstr ""
+
+#: sabnzbd/skintext.py:700
+msgid "Original Foldername"
+msgstr ""
+
+#: sabnzbd/skintext.py:701
+msgid "Lower Case"
+msgstr ""
+
+#: sabnzbd/skintext.py:702
+msgid "TEXT"
+msgstr ""
+
+#: sabnzbd/skintext.py:703
+msgid "text"
+msgstr ""
+
+#: sabnzbd/skintext.py:704
+msgid "file"
+msgstr ""
+
+#: sabnzbd/skintext.py:705
+msgid "folder"
+msgstr ""
+
+#: sabnzbd/skintext.py:706
+msgid "Sort String"
+msgstr ""
+
+#: sabnzbd/skintext.py:707
+msgid "Multi-part label"
+msgstr ""
+
+#: sabnzbd/skintext.py:708
+msgid "In folders"
+msgstr ""
+
+#: sabnzbd/skintext.py:709
+msgid "No folders"
+msgstr ""
+
+#: sabnzbd/skintext.py:710
+msgid "Date Sorting"
+msgstr ""
+
+#: sabnzbd/skintext.py:711
+msgid "Enable Date Sorting"
+msgstr ""
+
+#: sabnzbd/skintext.py:712
+msgid "Show Name folder"
+msgstr ""
+
+#: sabnzbd/skintext.py:713
+msgid "Year-Month Folders"
+msgstr ""
+
+#: sabnzbd/skintext.py:714
+msgid "Daily Folders"
+msgstr ""
+
+#: sabnzbd/skintext.py:715 [Note for title expression in Sorting that does case adjustment]
+msgid "case-adjusted"
+msgstr ""
+
+#: sabnzbd/skintext.py:716
+msgid "Processed Result"
+msgstr ""
+
+#: sabnzbd/skintext.py:719
+msgid "Rarely used options. For their meaning and explanation, click on the Help button to go to the Wiki page.<br>Don't change these without checking the Wiki first, as some have serious side-effects.<br>The default values are between parentheses."
+msgstr ""
+
+#: sabnzbd/skintext.py:723
+msgid "Values"
+msgstr ""
+
+#: sabnzbd/skintext.py:726 [Job details page]
+msgid "Edit NZB Details"
+msgstr ""
+
+#: sabnzbd/skintext.py:728 [Job details page, delete button]
+msgid "Delete"
+msgstr ""
+
+#: sabnzbd/skintext.py:729 [Job details page, move file to top]
+msgid "Top"
+msgstr ""
+
+#: sabnzbd/skintext.py:730 [Job details page, move file one place up]
+msgid "Up"
+msgstr ""
+
+#: sabnzbd/skintext.py:731 [Job details page, move file one place down]
+msgid "Down"
+msgstr ""
+
+#: sabnzbd/skintext.py:732 [Job details page, move file to bottom]
+msgid "Bottom"
+msgstr ""
+
+#: sabnzbd/skintext.py:733 [Job details page, select all files]
+msgid "All"
+msgstr ""
+
+#: sabnzbd/skintext.py:735 [Job details page, invert file selection]
+msgid "Invert"
+msgstr ""
+
+#: sabnzbd/skintext.py:736 [Job details page, filename column header]
+msgid "Filename"
+msgstr ""
+
+#: sabnzbd/skintext.py:737 [Job details page, subject column header]
+msgid "Subject"
+msgstr ""
+
+#: sabnzbd/skintext.py:739 [Job details page, section header]
+msgid "Selection"
+msgstr ""
+
+#: sabnzbd/skintext.py:744 # sabnzbd/skintext.py:847
+msgid "Pause for 5 minutes"
+msgstr ""
+
+#: sabnzbd/skintext.py:745 # sabnzbd/skintext.py:848
+msgid "Pause for 15 minutes"
+msgstr ""
+
+#: sabnzbd/skintext.py:746 # sabnzbd/skintext.py:849
+msgid "Pause for 30 minutes"
+msgstr ""
+
+#: sabnzbd/skintext.py:747 # sabnzbd/skintext.py:850
+msgid "Pause for 1 hour"
+msgstr ""
+
+#: sabnzbd/skintext.py:748 # sabnzbd/skintext.py:851
+msgid "Pause for 3 hours"
+msgstr ""
+
+#: sabnzbd/skintext.py:749 # sabnzbd/skintext.py:852
+msgid "Pause for 6 hours"
+msgstr ""
+
+#: sabnzbd/skintext.py:751 # sabnzbd/skintext.py:868
+msgid "left"
+msgstr ""
+
+#: sabnzbd/skintext.py:752 # sabnzbd/skintext.py:889
+msgid "Free Space"
+msgstr ""
+
+#: sabnzbd/skintext.py:753
+msgid "Temp Folder"
+msgstr ""
+
+#: sabnzbd/skintext.py:754
+msgid "Search"
+msgstr ""
+
+#: sabnzbd/skintext.py:755 # sabnzbd/skintext.py:855
+msgid "Multi-Operations"
+msgstr ""
+
+#: sabnzbd/skintext.py:756
+msgid "Hold shift key to select a range"
+msgstr ""
+
+#: sabnzbd/skintext.py:757
+msgid "Check all"
+msgstr ""
+
+#: sabnzbd/skintext.py:758
+msgid "Restart SABnzbd"
+msgstr ""
+
+#: sabnzbd/skintext.py:760
+msgid "Status and interface options"
+msgstr ""
+
+#: sabnzbd/skintext.py:761
+msgid "Or drag and drop files in the window!"
+msgstr ""
+
+#: sabnzbd/skintext.py:765
+msgid "Lost connection to SABnzbd.."
+msgstr ""
+
+#: sabnzbd/skintext.py:766
+msgid "In case of SABnzbd restart this screen will disappear automatically!"
+msgstr ""
+
+#: sabnzbd/skintext.py:767 # sabnzbd/skintext.py:875
+msgid "Disabled"
+msgstr ""
+
+#: sabnzbd/skintext.py:778 # sabnzbd/skintext.py:927
+msgid "Refresh rate"
+msgstr ""
+
+#: sabnzbd/skintext.py:779
+msgid "Use global interface settings"
+msgstr ""
+
+#: sabnzbd/skintext.py:780
+msgid "Queue item limit"
+msgstr ""
+
+#: sabnzbd/skintext.py:781
+msgid "History item limit"
+msgstr ""
+
+#: sabnzbd/skintext.py:782
+msgid "Date format"
+msgstr ""
+
+#: sabnzbd/skintext.py:783
+msgid "Extra queue column"
+msgstr ""
+
+#: sabnzbd/skintext.py:784 # sabnzbd/skintext.py:873
+msgid "page"
+msgstr ""
+
+#: sabnzbd/skintext.py:785 # sabnzbd/skintext.py:874
+msgid "Everything"
+msgstr ""
+
+#: sabnzbd/skintext.py:786
+msgid "Loading"
+msgstr ""
+
+#: sabnzbd/skintext.py:787
+msgid "articles"
+msgstr ""
+
+#: sabnzbd/skintext.py:788 # sabnzbd/skintext.py:893
+msgid "Queue repair"
+msgstr ""
+
+#: sabnzbd/skintext.py:789
+msgid "Show active connections"
+msgstr ""
+
+#: sabnzbd/skintext.py:791
+msgid "Orphaned jobs"
+msgstr ""
+
+#: sabnzbd/skintext.py:792
+msgid "Send back to queue"
+msgstr ""
+
+#: sabnzbd/skintext.py:793 # sabnzbd/skintext.py:928
+msgid "Delete All"
+msgstr ""
+
+#: sabnzbd/skintext.py:795
+msgid "Fetch NZB from URL"
+msgstr ""
+
+#: sabnzbd/skintext.py:796
+msgid "Upload NZB"
+msgstr ""
+
+#: sabnzbd/skintext.py:798 # sabnzbd/skintext.py:885
+msgid "Optionally specify a filename"
+msgstr ""
+
+#: sabnzbd/skintext.py:799
+msgid "Formats: .nzb, .rar, .zip, .gz, .bz2"
+msgstr ""
+
+#: sabnzbd/skintext.py:800
+msgid "Submit"
+msgstr ""
+
+#: sabnzbd/skintext.py:801 # sabnzbd/skintext.py:837
+msgid "Open Informational URL"
+msgstr ""
+
+#: sabnzbd/skintext.py:802
+msgid "Submitted. Thank you!"
+msgstr ""
+
+#: sabnzbd/skintext.py:803
+msgid "Nothing selected!"
+msgstr ""
+
+#: sabnzbd/skintext.py:804
+msgid "Remove all selected files"
+msgstr ""
+
+#: sabnzbd/skintext.py:805
+msgid "Hide/show completed files"
+msgstr ""
+
+#: sabnzbd/skintext.py:808 # sabnzbd/skintext.py:838
+msgid "View Script Log"
+msgstr ""
+
+#: sabnzbd/skintext.py:813 # sabnzbd/skintext.py:846
+msgid "Update Available!"
+msgstr ""
+
+#: sabnzbd/skintext.py:814 [Don't translate LocalStorage]
+msgid "LocalStorage (cookies) are disabled in your browser, interface settings will be lost after you close the browser!"
+msgstr ""
+
+#: sabnzbd/skintext.py:815 # sabnzbd/skintext.py:925
+msgid "Custom"
+msgstr ""
+
+#: sabnzbd/skintext.py:816
+msgid "Compact layout"
+msgstr ""
+
+#: sabnzbd/skintext.py:817 # sabnzbd/skintext.py:878
+msgid "Confirm Queue Deletions"
+msgstr ""
+
+#: sabnzbd/skintext.py:818 # sabnzbd/skintext.py:879
+msgid "Confirm History Deletions"
+msgstr ""
+
+#: sabnzbd/skintext.py:819
+msgid "How long or untill when do you want to pause? (in English!)"
+msgstr ""
+
+#: sabnzbd/skintext.py:820
+msgid "Sorry, we could not interpret that. Try again."
+msgstr ""
+
+#: sabnzbd/skintext.py:821 # sabnzbd/skintext.py:854
+msgid "Pause for..."
+msgstr ""
+
+#: sabnzbd/skintext.py:822
+msgid "Sort by Age <small>Oldest&rarr;Newest</small>"
+msgstr ""
+
+#: sabnzbd/skintext.py:823
+msgid "Sort by Age <small>Newest&rarr;Oldest</small>"
+msgstr ""
+
+#: sabnzbd/skintext.py:824
+msgid "Sort by Name <small>A&rarr;Z</small>"
+msgstr ""
+
+#: sabnzbd/skintext.py:825
+msgid "Sort by Name <small>Z&rarr;A</small>"
+msgstr ""
+
+#: sabnzbd/skintext.py:826
+msgid "Sort by Size <small>Smallest&rarr;Largest</small>"
+msgstr ""
+
+#: sabnzbd/skintext.py:827
+msgid "Sort by Size <small>Largest&rarr;Smallest</small>"
+msgstr ""
+
+#: sabnzbd/skintext.py:828
+msgid "Uploading"
+msgstr ""
+
+#: sabnzbd/skintext.py:829
+msgid "Forcing disconnect"
+msgstr ""
+
+#: sabnzbd/skintext.py:830
+msgid "Removing job"
+msgstr ""
+
+#: sabnzbd/skintext.py:831
+msgid "Removing jobs"
+msgstr ""
+
+#: sabnzbd/skintext.py:839 # sabnzbd/skintext.py:908
+msgid "Prev"
+msgstr ""
+
+#: sabnzbd/skintext.py:840 # sabnzbd/skintext.py:909 # sabnzbd/skintext.py:940 [Button to go to next Wizard page]
+msgid "Next"
+msgstr ""
+
+#: sabnzbd/skintext.py:841
+msgid "Purge the History?"
+msgstr ""
+
+#: sabnzbd/skintext.py:842
+msgid "You must enable JavaScript for Plush to function!"
+msgstr ""
+
+#: sabnzbd/skintext.py:844
+msgid "Refresh"
+msgstr ""
+
+#: sabnzbd/skintext.py:845
+msgid "Options"
+msgstr ""
+
+#: sabnzbd/skintext.py:853 # sabnzbd/skintext.py:911
+msgid "Pause for how many minutes?"
+msgstr ""
+
+#: sabnzbd/skintext.py:856
+msgid "Top Menu"
+msgstr ""
+
+#: sabnzbd/skintext.py:857
+msgid "On Finish"
+msgstr ""
+
+#: sabnzbd/skintext.py:858
+msgid "Sort"
+msgstr ""
+
+#: sabnzbd/skintext.py:859
+msgid "Sort by Age <small>(Oldest&rarr;Newest)</small>"
+msgstr ""
+
+#: sabnzbd/skintext.py:860
+msgid "Sort by Age <small>(Newest&rarr;Oldest)</small>"
+msgstr ""
+
+#: sabnzbd/skintext.py:861
+msgid "Sort by Name <small>(A&rarr;Z)</small>"
+msgstr ""
+
+#: sabnzbd/skintext.py:862
+msgid "Sort by Name <small>(Z&rarr;A)</small>"
+msgstr ""
+
+#: sabnzbd/skintext.py:863
+msgid "Sort by Size <small>(Smallest&rarr;Largest)</small>"
+msgstr ""
+
+#: sabnzbd/skintext.py:864
+msgid "Sort by Size <small>(Largest&rarr;Smallest)</small>"
+msgstr ""
+
+#: sabnzbd/skintext.py:865
+msgid "Purge the Queue?"
+msgstr ""
+
+#: sabnzbd/skintext.py:866
+msgid "Retry all failed jobs in History?"
+msgstr ""
+
+#: sabnzbd/skintext.py:867
+msgid "Purge"
+msgstr ""
+
+#: sabnzbd/skintext.py:869 [Used in speed menu. Split in two lines if too long.]
+msgid "Max Speed"
+msgstr ""
+
+#: sabnzbd/skintext.py:870
+msgid "Range"
+msgstr ""
+
+#: sabnzbd/skintext.py:871
+msgid "Reset"
+msgstr ""
+
+#: sabnzbd/skintext.py:872
+msgid "Apply to Selected"
+msgstr ""
+
+#: sabnzbd/skintext.py:876
+msgid "Refresh Rate"
+msgstr ""
+
+#: sabnzbd/skintext.py:877
+msgid "Container Width"
+msgstr ""
+
+#: sabnzbd/skintext.py:880
+msgid "This will prevent refreshing content when your mouse cursor is hovering over the queue."
+msgstr ""
+
+#: sabnzbd/skintext.py:881
+msgid "Block Refreshes on Hover"
+msgstr ""
+
+#: sabnzbd/skintext.py:882 [Fetch from URL button in "Add NZB" dialog box]
+msgid "Fetch"
+msgstr ""
+
+#: sabnzbd/skintext.py:883 [Upload button in "Add NZB" dialog box]
+msgid "Upload"
+msgstr ""
+
+#: sabnzbd/skintext.py:884
+msgid "Upload: .nzb .rar .zip .gz, .bz2"
+msgstr ""
+
+#: sabnzbd/skintext.py:886 # sabnzbd/skintext.py:932
+msgid "Progress"
+msgstr ""
+
+#: sabnzbd/skintext.py:888
+msgid "Not enough disk space to complete downloads!"
+msgstr ""
+
+#: sabnzbd/skintext.py:890
+msgid "Free (Temp)"
+msgstr ""
+
+#: sabnzbd/skintext.py:891
+msgid "IDLE"
+msgstr ""
+
+#: sabnzbd/skintext.py:892
+msgid "Downloads"
+msgstr ""
+
+#: sabnzbd/skintext.py:896
+msgid "Delete Completed"
+msgstr ""
+
+#: sabnzbd/skintext.py:897
+msgid "Delete the all failed items from the history?"
+msgstr ""
+
+#: sabnzbd/skintext.py:898
+msgid "Delete Failed"
+msgstr ""
+
+#: sabnzbd/skintext.py:899
+msgid "Retry all failed jobs?"
+msgstr ""
+
+#: sabnzbd/skintext.py:900 [Link in SMPL for "Retry all failed jobs"]
+msgid "Retry all"
+msgstr ""
+
+#: sabnzbd/skintext.py:901
+msgid "Links"
+msgstr ""
+
+#: sabnzbd/skintext.py:904
+msgid "Showing %s to %s out of %s results"
+msgstr ""
+
+#: sabnzbd/skintext.py:905
+msgid "No results"
+msgstr ""
+
+#: sabnzbd/skintext.py:906
+msgid "Showing one result"
+msgstr ""
+
+#: sabnzbd/skintext.py:907
+msgid "First"
+msgstr ""
+
+#: sabnzbd/skintext.py:910
+msgid "Last"
+msgstr ""
+
+#: sabnzbd/skintext.py:915
+msgid "Email Sent!"
+msgstr ""
+
+#: sabnzbd/skintext.py:916
+msgid "Notification Sent!"
+msgstr ""
+
+#: sabnzbd/skintext.py:917
+msgid "Saving.."
+msgstr ""
+
+#: sabnzbd/skintext.py:918
+msgid "Saved"
+msgstr ""
+
+#: sabnzbd/skintext.py:920
+msgid "Speed"
+msgstr ""
+
+#: sabnzbd/skintext.py:921
+msgid "Toggle Add NZB"
+msgstr ""
+
+#: sabnzbd/skintext.py:922
+msgid "DualView1"
+msgstr ""
+
+#: sabnzbd/skintext.py:923
+msgid "DualView2"
+msgstr ""
+
+#: sabnzbd/skintext.py:926
+msgid "Are you sure you want to restart SABnzbd?"
+msgstr ""
+
+#: sabnzbd/skintext.py:929
+msgid "Hide Edit Options"
+msgstr ""
+
+#: sabnzbd/skintext.py:930
+msgid "Show Edit Options"
+msgstr ""
+
+#: sabnzbd/skintext.py:931
+msgid "Edit"
+msgstr ""
+
+#: sabnzbd/skintext.py:933
+msgid "Timeleft"
+msgstr ""
+
+#: sabnzbd/skintext.py:937
+msgid "SABnzbd Quick-Start Wizard"
+msgstr ""
+
+#: sabnzbd/skintext.py:938
+msgid "SABnzbd Version"
+msgstr ""
+
+#: sabnzbd/skintext.py:939 [Button to go to previous Wizard page]
+msgid "Previous"
+msgstr ""
+
+#: sabnzbd/skintext.py:941
+msgid "Server Details"
+msgstr ""
+
+#: sabnzbd/skintext.py:942
+msgid "Please enter in the details of your primary usenet provider."
+msgstr ""
+
+#: sabnzbd/skintext.py:943
+msgid "The number of connections allowed by your provider"
+msgstr ""
+
+#: sabnzbd/skintext.py:944 [Wizard: examples of amount of connections]
+msgid "E.g. 8 or 20"
+msgstr ""
+
+#: sabnzbd/skintext.py:945
+msgid "Select only if your provider allows SSL connections."
+msgstr ""
+
+#: sabnzbd/skintext.py:946
+msgid "Click to test the entered details."
+msgstr ""
+
+#: sabnzbd/skintext.py:947 [Abbreviation for "for example"]
+msgid "E.g."
+msgstr ""
+
+#: sabnzbd/skintext.py:949 [Wizard step]
+msgid "Restarting SABnzbd..."
+msgstr ""
+
+#: sabnzbd/skintext.py:950 [Wizard step]
+msgid "Setup is now complete!"
+msgstr ""
+
+#: sabnzbd/skintext.py:951 [Wizard tip]
+msgid "SABnzbd will now be running in the background."
+msgstr ""
+
+#: sabnzbd/skintext.py:952 [Wizard tip]
+msgid "Closing any browser windows/tabs will NOT close SABnzbd."
+msgstr ""
+
+#: sabnzbd/skintext.py:953 [Wizard tip]
+msgid "After SABnzbd has finished restarting you will be able to access it at the following location: %s"
+msgstr ""
+
+#: sabnzbd/skintext.py:954 [Wizard tip]
+msgid "It is recommended you right click and bookmark this location and use this bookmark to access SABnzbd when it is running in the background."
+msgstr ""
+
+#: sabnzbd/skintext.py:955 [Will be appended with a wiki-link, adjust word order accordingly]
+msgid "Further help can be found on our"
+msgstr ""
+
+#: sabnzbd/skintext.py:956 [Wizard step]
+msgid "Go to SABnzbd"
+msgstr ""
+
+#: sabnzbd/skintext.py:957 [Wizard EXIT button on first page]
+msgid "Exit SABnzbd"
+msgstr ""
+
+#: sabnzbd/skintext.py:958 [Wizard START button on first page]
+msgid "Start Wizard"
+msgstr ""
+
+#: sabnzbd/skintext.py:959 [Wizard explain relation bits/sec bytes/sec]
+msgid "When your ISP speed is 10 Mbits/sec, enter here 1M"
+msgstr ""
+
+#: sabnzbd/skintext.py:962
+msgid ""
+"\n"
+"SABnzbd comes with ABSOLUTELY NO WARRANTY.\n"
+"This is free software, and you are welcome to redistribute it under certain conditions.\n"
+"It is licensed under the GNU GENERAL PUBLIC LICENSE Version 2 or (at your option) any later version.\n"
+msgstr ""
+
+#: sabnzbd/tvsort.py:312 [Error message]
+msgid "Error getting TV info (%s)"
+msgstr ""
+
+#: sabnzbd/tvsort.py:423 [Error message] # sabnzbd/tvsort.py:667 [Error message] # sabnzbd/tvsort.py:691 [Error message]
+#: sabnzbd/tvsort.py:873 [Error message]
+msgid "Failed to rename: %s to %s"
+msgstr ""
+
+#: sabnzbd/tvsort.py:1109 [Error message]
+msgid "Failed to rename similar file: %s to %s"
+msgstr ""
+
+#: sabnzbd/urlgrabber.py:122
+msgid "Server name does not resolve"
+msgstr ""
+
+#: sabnzbd/urlgrabber.py:125 # sabnzbd/urlgrabber.py:268
+msgid "Unauthorized access"
+msgstr ""
+
+#: sabnzbd/urlgrabber.py:245 [Error message]
+msgid "URLGRABBER CRASHED"
+msgstr ""
+
+#: sabnzbd/urlgrabber.py:307
+msgid "Unusable NZB file"
+msgstr ""
+
+#: sabnzbd/urlgrabber.py:310 # sabnzbd/urlgrabber.py:314
+msgid "URL Fetching failed; %s"
+msgstr ""
+
+#: sabnzbd/utils/servertests.py:36
+msgid "The hostname is not set."
+msgstr ""
+
+#: sabnzbd/utils/servertests.py:42
+msgid "There are no connections set. Please set at least one connection."
+msgstr ""
+
+#: sabnzbd/utils/servertests.py:75
+msgid "Password masked in ******, please re-enter"
+msgstr ""
+
+#: sabnzbd/utils/servertests.py:79
+msgid "Invalid server details"
+msgstr ""
+
+#: sabnzbd/utils/servertests.py:91
+msgid "Timed out: Try enabling SSL or connecting on a different port."
+msgstr ""
+
+#: sabnzbd/utils/servertests.py:93
+msgid "Timed out"
+msgstr ""
+
+#: sabnzbd/utils/servertests.py:98
+msgid "Invalid server address."
+msgstr ""
+
+#: sabnzbd/utils/servertests.py:102
+msgid "Server quit during login sequence."
+msgstr ""
+
+#: sabnzbd/utils/servertests.py:123
+msgid "Server requires username and password."
+msgstr ""
+
+#: sabnzbd/utils/servertests.py:126
+msgid "Connection Successful!"
+msgstr ""
+
+#: sabnzbd/utils/servertests.py:132
+msgid "Too many connections, please pause downloading or try again later"
+msgstr ""
+
+#: sabnzbd/utils/servertests.py:135
+msgid "Could not determine connection result (%s)"
+msgstr ""
+
